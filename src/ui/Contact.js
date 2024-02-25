@@ -105,7 +105,7 @@ const Contact = () => {
                     <h4>Email:</h4>
                     <p>
                       <a href="mailto:info@symbioticinfo.com">
-                        info@symbioticinfo.com
+                      cvidia@gmail.com
                       </a>
                     </p>
                   </div>

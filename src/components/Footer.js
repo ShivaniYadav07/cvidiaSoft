@@ -92,7 +92,7 @@ const Footer = () => {
                   <strong>Phone:</strong> +91 7017000014 <br />
                   <strong>Email: </strong>
                   <a href="mailto:info@symbioticinfo.com">                  
-                     info@symbioticinfo.com
+                     cvidia@gmail.com
                   </a> 
                   <br />
                 </address>
