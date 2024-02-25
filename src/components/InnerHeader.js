@@ -52,11 +52,12 @@ const InnerHeader = () => {
       <header id="header" className="header fixed-top">
         <div className="container-fluid container-xl d-flex align-items-center justify-content-between">
           <Link to="/" className="logo" onClick={toTop}>
-            <img
+            {/* <img
               src={logo}
               alt="Symbiotic Info tech Pvt. Ltd"
               title="Symbiotic Info tech Pvt. Ltd"
-            />
+            /> */}
+            <h2>Cvidia</h2>
           </Link>
           <span  onClick={mobilemenu}>  
           <i className="mobile-nav-toggle mobile-nav-show bi bi-list"     

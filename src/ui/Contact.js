@@ -8,7 +8,6 @@ import emailjs from 'emailjs-com'
 
 
 const Contact = () => {
-  //submit button enable all fileds submited
   const form = useRef();
   const inputRef = useRef(null);
 
@@ -22,10 +21,8 @@ const Contact = () => {
   const [errors, setErrors] = useState({});
   const [submitting, setSubmitting] = useState(false);
 
-  // destructure all object values
   const { username, email, subject, message } = inputFields;
 
-  // check the form fileds lenth
   const validateValues = (inputValues) => {
     let errors = {};
 
@@ -54,11 +51,8 @@ const Contact = () => {
     setErrors(validateValues(inputFields));
     setSubmitting(true);
 
-    // email configure
     emailjs.sendForm('service_k80xoyk', 'template_q6z4pl4', form.current, 'yV95_dZd7WA5uN3f7')
       .then((result) => {
-          //console.log(result.text);
-          //console.log("Message sent successfully")
          
       }, (error) => {
           console.log(error.text);
@@ -79,7 +73,7 @@ const Contact = () => {
     if (Object.keys(errors).length === 0 && submitting) {
       finishSubmit();
       }
-  }, [errors]);
+  });
 
   return (
     <>
@@ -100,12 +94,12 @@ const Contact = () => {
                     <h4>Location:</h4>
                     <h5>India:</h5>
                     <p>
-                      # 1,Sundaram Illam,Chellamal Street, <br /> Shenoy Nagar,
-                      Chennai - 600 030.
+                      eathel, Laksar Road <br /> Haridwar,
+                      Uttarakhand - 249404.
                     </p>
-                    <br />
+                    {/* <br />
                     <h5>U.A.E:</h5>
-                    <p>P.O.Box No 95114,Abu Dhabi,UAE </p>
+                    <p>P.O.Box No 95114,Abu Dhabi,UAE </p> */}
                   </div>
                 </div>
 
@@ -125,7 +119,7 @@ const Contact = () => {
                   <i className="bi bi-phone flex-shrink-0"></i>
                   <div>
                     <h4>Call:</h4>
-                    <p>+91 - 44 - 4208 2102</p>
+                    <p>+91 7017000014</p>
                   </div>
                 </div>
               </div>

@@ -22,8 +22,7 @@ const Service = () => {
               <h2>
                 We are a
                 <span style={{ color: "#155bd5" }}> GLOBAL LEADER</span> in
-                Telcom VAS, offer Services across Educational Content,
-                Entertainment Content, Games and sports
+                Embark on a journey where virtual dreams seamlessly blend with digital realities, as we unleash the pinnacle of web excellence.
               </h2>
             </div>
 
@@ -53,7 +52,7 @@ const Service = () => {
                   <i className="bi bi-book" style={{ color: "#f57813" }}></i>
                 </div>
                 <div>
-                  <h4 className="title"> Educational Content </h4>
+                  <h4 className="title"> Web Development </h4>
                   <p className="description">
                     
                     Education is the key to unlocking the golden door of
@@ -101,7 +100,7 @@ const Service = () => {
                   ></i>
                 </div>
                 <div>
-                  <h4 className="title"> Entertainment Content </h4>
+                  <h4 className="title"> Virtual Reality </h4>
                   <p className="description">
                     Our Entertainment content can keep the consumer engaged for
                     hours if that’s what one is interested in. We have an
@@ -154,7 +153,7 @@ const Service = () => {
                   ></i>
                 </div>
                 <div>
-                  <h4 className="title"> Games </h4>
+                  <h4 className="title"> Animations </h4>
                   <p className="description">
                     Get access to a bunch of games ranging from Action,
                     Adventure, Arcade, Board, Cards, Casino ... and many to play
@@ -186,7 +185,7 @@ const Service = () => {
                   ></i>
                 </div>
                 <div>
-                  <h4 className="title"> Sports </h4>
+                  <h4 className="title"> Hosting </h4>
                   <p className="description">
                     Learning a sport is fun and challenging... sports like
                     football, cricket, Tennis, Badminton, Rugby, volleyball and

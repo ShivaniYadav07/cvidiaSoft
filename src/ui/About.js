@@ -33,7 +33,7 @@ const About = () => {
                   <img src={about_img} className="img-fluid" alt="Helping Clients achieve their Vision" title="Helping Clients achieve their Vision" />
                </div>
                <div className="col-lg-6">
-                  <p> We started Symbiotic Infotech in 2005. When we started our company, we knew we would be working together with our mobile carrier clients to help increase their top-line revenue.</p>
+                  <p> When we started Cvidia company, we knew we would be working together with our mobile carrier clients to help increase their top-line revenue.</p>
                   <p> We came up with the name Symbiotic because the definition of a symbiotic relationship is one in which organisms, people, or things exist together in a way that benefits them all. As our stated mission suggest, we exist to benefit our mobile carrier clients by increasing their top line revenue.</p>
                   <p> Since then, Symbiotic has seen unprecedented growth and is one of the largest and fastest growing VAS companies in India. We have generated multi-million dollars in revenue for our clients and currently service over 20 million customers and growing.</p>
                   <p> Our determination to help our clients succeed is only one facet of Symbiotic. When we started Symbiotic, we wanted to create a company that not only succeeded financially, we strive to take care of our employees, and to give back to our community. That is why Symbiotic donates a portion of every dollar we earn to make a difference in this world.</p>
@@ -96,33 +96,34 @@ const About = () => {
             </div>
             <div className="row member d-flex align-items-center ">
                <div className="col-md-2">
-                  <div className="pic"><img src={manag_photo1} className="img-fluid" alt=""/></div>
+                  <div className="pic"></div>
                </div>
                <div className="col-md-10">
                   <div className="member-info">
-                     <h4>T.Padmakumar</h4>
+                     <h4>John deo</h4>
                      <span>Co-Founder & Director</span>
-                     <p>Padma is a visionary Technocrat with 16 Years of experience and has worked with consulting majors & service industries in the field of IT technologies. His specialization includes Networking, Securities, System Architecture, Data base and Enterprise solutions .</p>
+                     <p>Sundar is a visionary and entrepreneur in his own right. He has worked with IT and Engineering majors before entering the telecom business. He has over 14 years of management experience with IT & Engineering majors and has significant global experience and also an expert in corporate alliance.
+                     </p>
                      <div className="social">
-                     <Link to ="/"><i className="bi bi-twitter"></i></Link>                
-                     <Link to ="/"> <i className="bi bi-linkedin"></i> </Link>
+                     <Link to ="https://www.google.com"><i className="bi bi-twitter"></i></Link>                
+                     <Link to ="https://www.google.com"> <i className="bi bi-linkedin"></i> </Link>
                      </div>
                   </div>
                </div>
             </div>
             <div className="row member d-flex align-items-center mt-4">
                <div className="col-md-2">
-                  <div className="pic"><img src={manag_photo2} className="img-fluid" alt="" /></div>
+                  <div className="pic"></div>
                </div>
                <div className="col-md-10">
                   <div className="member-info">
-                     <h4>V.Sundaramoorthy </h4>
+                     <h4>John deo </h4>
                      <span>Co-Founder & Director</span>
                      <p>Sundar is a visionary and entrepreneur in his own right. He has worked with IT and Engineering majors before entering the telecom business. He has over 14 years of management experience with IT & Engineering majors and has significant global experience and also an expert in corporate alliance. </p>
                      <p> Sundar has extensive multi-functional management experience in marketing, sales, business and corporate development and holds a Bachelors degree in  Electrical & Electronic Engineering.</p>
                      <div className="social">
-                        <Link to ="/"><i className="bi bi-twitter"></i></Link>                
-                        <Link to ="https://www.linkedin.com/in/sundaramoorthy-velayutham-92697aa/"> <i className="bi bi-linkedin" target="_blank"></i> </Link>
+                        <Link to ="https://www.google.com"><i className="bi bi-twitter"></i></Link>                
+                        <Link to ="https://www.google.com"> <i className="bi bi-linkedin" target="_blank"></i> </Link>
                      </div>
                   </div>
                </div>

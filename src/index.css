@@ -26,10 +26,10 @@
 /* Colors */
 :root {
 --color-default: #2b180d;
-  --color-primary: #155bd5;
+  --color-primary: #0a7588;
   --color-secondary: #1b2f45;
-  --primary: #155bd5;
-  --primary-dark: #1c3ab6;
+  --primary: #0a7588;
+  --primary-dark: #0a7588;
   --primary-light: #e2f1ff;
   --accent: #00d4d7;
   --accent-dark: #00bac1;
@@ -62,15 +62,15 @@
   --light-3: #fafafa;
   --white: #ffffff;
    --color-white: #ffffff;
-  --gradient-1: linear-gradient(180deg, #155bd5 0%, #1c3ab6 100%);
-  --gradient-2: linear-gradient(180deg, #155bd5 13.02%, #00d4d7 85.42%);
-  --gradient-3: linear-gradient(180deg, #155bd5 0%, #8f15d5 100%);
-  --gradient-4: linear-gradient(180deg, #155bd5 0%, #13d527 100%);
-  --gradient-5: linear-gradient(180deg, #155bd5 0%, #15bbd5 100%);
-  --gradient-6: linear-gradient(180deg, #155bd5 0%, #dbbb25 100%);
-  --gradient-7: linear-gradient(180deg, #155bd5 0%, #e6185e 100%);
-  --gradient-8: linear-gradient(180deg, #1c3ab6 0%, #00bac1 100%);
-  --gradient-9: linear-gradient(180deg, #00d4d7 13.02%, #155bd5 85.42%);
+  --gradient-1: linear-gradient(180deg, #0a7588 0%, #0a7588 100%);
+  --gradient-2: linear-gradient(180deg, #0a7588 13.02%, #00d4d7 85.42%);
+  --gradient-3: linear-gradient(180deg, #0a7588 0%, #8f15d5 100%);
+  --gradient-4: linear-gradient(180deg, #0a7588 0%, #13d527 100%);
+  --gradient-5: linear-gradient(180deg, #0a7588 0%, #15bbd5 100%);
+  --gradient-6: linear-gradient(180deg, #0a7588 0%, #dbbb25 100%);
+  --gradient-7: linear-gradient(180deg, #0a7588 0%, #e6185e 100%);
+  --gradient-8: linear-gradient(180deg, #0a7588 0%, #00bac1 100%);
+  --gradient-9: linear-gradient(180deg, #00d4d7 13.02%, #0a7588 85.42%);
   --shadow-1: 0px 0px 1px rgba(40, 41, 61, 0.08),
     0px 0.5px 2px rgba(96, 97, 112, 0.16);
   --shadow-2: 0px 0px 1px rgba(40, 41, 61, 0.04),
@@ -229,7 +229,7 @@ section {
 
 .breadcrumbs:before {
   content: "";
-  background-color: rgba(21, 91, 213, .9);  
+  background-color: rgba(9, 90, 110, 0.9);  
   position: absolute;
   inset: 0;
 }
@@ -380,17 +380,20 @@ section {
   padding: 12px 0;
 }
 
-.header .logo img {
-  /*max-height: 40px;*/
+/* .header .logo img {
   margin-right: 6px;
-}
+  color: #fff;
+  font: bold 2px;
+} */
 
-.header .logo h1 {
+.header .logo h2 {
   font-size: 30px;
   font-weight: 700;
   color: #fff;
   font-family: var(--font-secondary);
   margin: 0;
+  line-height: 2px;
+  
 }
 
 /*--------------------------------------------------------------
@@ -811,7 +814,7 @@ position: relative;
 
 
 .carousel-indicators [data-bs-target] {  
-   background-color: #155bd5;
+   background-color: #0b6b66;
    }
 
 
@@ -1057,7 +1060,7 @@ position: relative;
 # Call To Action Section
 --------------------------------------------------------------*/
 .facts {
- background: linear-gradient(rgba(21 91 213 / 80%), rgba(21 91 213 / 100%)), url("./img/cta-bg1.jpg") center center;
+ background: linear-gradient(rgba(12, 68, 82, 0.8), rgba(16, 117, 143, 0.8)), url("./img/cta-bg1.jpg") center center;
   background-size: cover;
   padding: 100px 0; 
 }

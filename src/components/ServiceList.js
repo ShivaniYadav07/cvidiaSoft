@@ -9,8 +9,7 @@ const ServiceList = () => {
           <div className="section-header">
             <h2>What we do? </h2>
             <p>
-              We are a global leader in Telcom VAS, offer Services across
-              Educational Content, Entertainment Content, Games and sports{" "}
+            Empowering businesses through cutting-edge website development and immersive 3D VR experiences.{" "}
             </p>
           </div>
           <div className="row gy-5">
@@ -26,7 +25,7 @@ const ServiceList = () => {
                 <div>
                   <h4 className="title">
                     <Link to="/ervices" className="stretched-link">
-                      Educational Content{" "}
+                      Web Development{" "}
                     </Link>
                   </h4>
                   <p className="description">
@@ -57,7 +56,7 @@ const ServiceList = () => {
                 <div>
                   <h4 className="title">
                     <Link to="/services" className="stretched-link">
-                      Entertainment Content
+                      Virtual Reality
                     </Link>
                   </h4>
                   <p className="description">
@@ -88,7 +87,7 @@ const ServiceList = () => {
                 <div>
                   <h4 className="title">
                     <Link to="/services" className="stretched-link">
-                      Games{" "}
+                      Animations{" "}
                     </Link>
                   </h4>
                   <p className="description">
@@ -119,7 +118,7 @@ const ServiceList = () => {
                 <div>
                   <h4 className="title">
                     <Link to="/services" className="stretched-link">
-                      Sports{" "}
+                      Hosting{" "}
                     </Link>
                   </h4>
                   <p className="description">

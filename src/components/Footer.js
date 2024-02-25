@@ -13,22 +13,22 @@ const Footer = () => {
             <div className="row gy-4">
               <div className="col-lg-4 col-md-12 footer-info">
                 <Link to="/" className="logo d-flex align-items-center">
-                  <img src={footerLogo} alt="" title="" />
+                  {/* <img src={footerLogo} alt="" title="" /> */}
+                  <h2>Cvidia</h2>
                 </Link>
                 <p>
-                  We are a global leader in Telcom VAS, offer Services across
-                  Educational Content, Entertainment Content, Games and sports
+                Embark on a journey where virtual dreams seamlessly blend with digital realities, as we unleash the pinnacle of web excellence.
                 </p>
                 <div className="social-links d-flex  mt-3">
-                  <Link to="/" className="twitter">
+                  <Link to="https://www.google.com" className="twitter">
                     <i className="bi bi-twitter"></i>
                   </Link>
 
-                  <Link to="/" className="facebook">
+                  <Link to="https://www.google.com" className="facebook">
                     <i className="bi bi-facebook"></i>
                   </Link>
                   
-                  <Link to ="https://www.linkedin.com/company/symbiotic-infotech-pvt-ltd/" className="linkedin">
+                  <Link to ="https://www.google.com" className="linkedin">
                     <i className="bi bi-linkedin"></i>
                   </Link>
                 </div>
@@ -64,22 +64,22 @@ const Footer = () => {
                   <li>
                     <i className="bi bi-dash"></i>
                     <HashLink smooth to ="/services/#Educational-content">
-                      Educational Content
+                      Web Development
                     </HashLink>
                   </li>
                   <li>
                     <i className="bi bi-dash"></i>
                     <HashLink smooth to ="/services/#Entertainment-content">
-                      Entertainment Content
+                      Virtual Reality
                     </HashLink>
                   </li>
                   <li>
                     <i className="bi bi-dash"></i>
-                    <HashLink smooth to="/services/#Games">Games</HashLink>
+                    <HashLink smooth to="/services/#Games">Animations</HashLink>
                   </li>
                   <li>
                     <i className="bi bi-dash"></i>
-                    <HashLink smooth to ="/services/#Sports">Sports</HashLink>
+                    <HashLink smooth to ="/services/#Sports">Hosting</HashLink>
                   </li>
                 </ul>
               </div>
@@ -87,10 +87,9 @@ const Footer = () => {
                 <h4>Contact Us</h4>
                 <address>
                  
-                  #1,Sundaram Illam, <br /> Chellamal Street, <br /> Shenoy
-                  Nagar, Chennai - 600 030. <br />
+                  eathel <br /> Laksar Road <br /> Haridwar, Uttarakhand - 249404. <br />
                   <br />
-                  <strong>Phone:</strong> +91 - 44 - 4208 2102 <br />
+                  <strong>Phone:</strong> +91 7017000014 <br />
                   <strong>Email: </strong>
                   <a href="mailto:info@symbioticinfo.com">                  
                      info@symbioticinfo.com
@@ -111,7 +110,7 @@ const Footer = () => {
                 </script>
               </span>
               &copy;  Copyright
-              <span> Symbiotic Infotech Pvt. Ltd </span>. All Rights Reserved
+              <span> Cvidia </span>. All Rights Reserved
             </div>
           </div>
         </div>
