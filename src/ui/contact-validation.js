@@ -6,32 +6,18 @@ import contactHeader from "../img/contact-header.jpg";
 
 const Contact = () => {
 
-  //const [formValues, setFormValues] = useState(intialValues);
     const [formErrors, setFormErrors] = useState({});
     const [isSubmit, setIsSubmit] = useState(false)
 
     
- //submit button enable all fileds submited 
-//const [isEnable, setEnable]=useState(true);
-  //get value from feedback form
   const [formValues, setFormValues] = useState({
     username: "",
     email: "",
     subject: "",
     message: "",
   });
-// destructure all object values
   const {username,email,subject,message} = formValues;
 
-  // check the form fileds lenth
-  // const handleKeyUp = ()=>{
-  //   if(username.length>0 && email.length>0 && subject.length>0 &&message.length>0){
-  //     setEnable(false)
-  //     }
-  //     else{
-  //       setEnable(true)
-  //     }
-  // }
 
   const handleChange = (event) => {
     setFormValues({...formValues, [event.target.name] : event.target.value} );  
@@ -113,7 +99,7 @@ const Contact = () => {
                     <h4>Email:</h4>
                     <p>
                       <a href="mailto:info@symbioticinfo.com">
-                        info@symbioticinfo.com
+                        cvidia@gmail.com
                       </a>
                     </p>
                   </div>

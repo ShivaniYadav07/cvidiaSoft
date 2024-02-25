@@ -66,7 +66,6 @@ const Contact = () => {
 
   const finishSubmit = () => {
     console.log(inputFields);   
-   //inputRef.current.value = '';
   };
 
   useEffect(() => {
@@ -97,9 +96,6 @@ const Contact = () => {
                       eathel, Laksar Road <br /> Haridwar,
                       Uttarakhand - 249404.
                     </p>
-                    {/* <br />
-                    <h5>U.A.E:</h5>
-                    <p>P.O.Box No 95114,Abu Dhabi,UAE </p> */}
                   </div>
                 </div>
 

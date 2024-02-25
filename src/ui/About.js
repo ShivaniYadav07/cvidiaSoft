@@ -2,8 +2,8 @@ import React from 'react'
 import AOS from "aos";
 import '../../node_modules/aos/dist/aos.css'
 import about_img from '../img/about-image.jpg'
-import manag_photo1 from '../img/team/Padmakumar.png';
-import manag_photo2 from '../img/team/Sundaramoorthy.png';
+// import manag_photo1 from '../img/team/Padmakumar.png';
+// import manag_photo2 from '../img/team/Sundaramoorthy.png';
 import InnerHeaderBanner from '../components/InnerHeaderBanner';
 import InnerHeader from '../components/InnerHeader';
 import Footer from '../components/Footer';
@@ -16,7 +16,6 @@ const About = () => {
       AOS.init();
       AOS.refresh();
     }, []);
-  
   return (
     <>
    <InnerHeader />

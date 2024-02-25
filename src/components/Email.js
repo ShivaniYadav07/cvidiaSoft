@@ -8,8 +8,7 @@ const Email = ({ mailto, label }) => {
             onClick={(e) => {
                 window.location.href = mailto;
                 e.preventDefault();
-            }}
-        >
+            }}>
             {label}
         </Link>
     );

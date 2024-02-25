@@ -14,7 +14,6 @@ const Service = () => {
     <>
       <InnerHeader />
       <InnerHeaderBanner name={"Services"} img = {serviceHeader}/>
-
       <main id="main">
         <section id="services-list" className="services-list">
           <div className="container" data-aos="fade-up">

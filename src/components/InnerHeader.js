@@ -7,7 +7,6 @@ import { useLocation } from 'react-router-dom'
 import { animateScroll as scroll } from "react-scroll";
 
 const InnerHeader = () => {
-//
 
   const toTop = () => {
     scroll.scrollToTop({ delay: 0, duration: 0 });

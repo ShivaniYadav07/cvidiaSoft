@@ -3,7 +3,6 @@ import React from 'react'
 const Facts = () => {
   return (
     <>
-  
       <section id="facts" className="facts">
         <div className="container" data-aos="fade-up">
           <div className="row justify-content-center">

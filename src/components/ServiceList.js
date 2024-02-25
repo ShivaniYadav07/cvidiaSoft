@@ -106,8 +106,7 @@ const ServiceList = () => {
             <div
               className="col-lg-6 col-md-6 service-item d-flex"
               data-aos="fade-up"
-              data-aos-delay="400"
-            >
+              data-aos-delay="400">
               <div className="single-service">
                 <div className="icon flex-shrink-0">
                   <i
