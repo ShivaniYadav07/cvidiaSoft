@@ -84,12 +84,12 @@ const Contact = () => {
                     <h4>Location:</h4>
                     <h5>India:</h5>
                     <p>
-                      # 1,Sundaram Illam,Chellamal Street, <br /> Shenoy Nagar,
-                      Chennai - 600 030.
+                      eathel, Laksar Road <br /> Haridwar,
+                      Uttarakhand - 247663.
                     </p>
-                    <br />
+                    {/* <br />
                     <h5>U.A.E:</h5>
-                    <p>P.O.Box No 95114,Abu Dhabi,UAE </p>
+                    <p>P.O.Box No 95114,Abu Dhabi,UAE </p> */}
                   </div>
                 </div>
 
@@ -109,7 +109,7 @@ const Contact = () => {
                   <i className="bi bi-phone flex-shrink-0"></i>
                   <div>
                     <h4>Call:</h4>
-                    <p>+91 - 44 - 4208 2102</p>
+                    <p>+91 7017000014</p>
                   </div>
                 </div>
               </div>

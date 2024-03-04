@@ -1,5 +1,5 @@
 import React from "react";
-import footerLogo from '../img/sym-logo.svg'
+import footerLogo from '../img/header-logo.png'
 import { Link } from "react-router-dom";
 import { HashLink } from "react-router-hash-link";
 
@@ -13,8 +13,8 @@ const Footer = () => {
             <div className="row gy-4">
               <div className="col-lg-4 col-md-12 footer-info">
                 <Link to="/" className="logo d-flex align-items-center">
-                  {/* <img src={footerLogo} alt="" title="" /> */}
-                  <h2>Cvidia</h2>
+                  <img src={footerLogo} alt="" title="" />
+                  {/* <h2>Cvidia</h2> */}
                 </Link>
                 <p>
                 Embark on a journey where virtual dreams seamlessly blend with digital realities, as we unleash the pinnacle of web excellence.
@@ -87,7 +87,7 @@ const Footer = () => {
                 <h4>Contact Us</h4>
                 <address>
                  
-                  eathel <br /> Laksar Road <br /> Haridwar, Uttarakhand - 249404. <br />
+                  eathel <br /> Laksar Road <br /> Haridwar, Uttarakhand - 247663. <br />
                   <br />
                   <strong>Phone:</strong> +91 7017000014 <br />
                   <strong>Email: </strong>

@@ -380,13 +380,14 @@ section {
   padding: 12px 0;
 }
 
-/* .header .logo img {
+.header .logo img {
   margin-right: 6px;
   color: #fff;
   font: bold 2px;
-} */
+  height: 100px;
+}
 
-.header .logo h2 {
+/* .header .logo img {
   font-size: 30px;
   font-weight: 700;
   color: #fff;
@@ -394,7 +395,7 @@ section {
   margin: 0;
   line-height: 2px;
   
-}
+} */
 
 /*--------------------------------------------------------------
 # Desktop Navigation
@@ -814,7 +815,7 @@ position: relative;
 
 
 .carousel-indicators [data-bs-target] {  
-   background-color: #0b6b66;
+   background-color: #ffffff;
    }
 
 
@@ -2806,6 +2807,7 @@ padding:10px;
   /*max-height: 40px;*/
    max-width: 140px;
   margin-right: 6px;
+  height: 80px;
 }
 
 .footer .footer-content .footer-info .logo span {

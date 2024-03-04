@@ -1,8 +1,8 @@
 import React from "react";
-import education from "../img/education-bg.png";
-import entertainment from "../img/entertainment-bg.png";
-import games from "../img/games-bg.png";
-import sports from "../img/sports-bg.png";
+import education from "../img/service1.png";
+import entertainment from "../img/vr1.png";
+import games from "../img/anim.jpeg";
+import sports from "../img/hosting.png";
 
 import InnerHeaderBanner from "../components/InnerHeaderBanner";
 import InnerHeader from "../components/InnerHeader";
@@ -48,7 +48,7 @@ const Service = () => {
                 data-aos-delay="100"
               >
                 <div className="icon flex-shrink-0">
-                  <i className="bi bi-book" style={{ color: "#f57813" }}></i>
+                  <i className="bi bi-laptop-fill" style={{ color: "#f57813" }}></i>
                 </div>
                 <div>
                   <h4 className="title"> Web Development </h4>
@@ -94,7 +94,7 @@ const Service = () => {
               >
                 <div className="icon flex-shrink-0">
                   <i
-                    className="bi bi-collection-play"
+                    className="bi bi-headset-vr"
                     style={{ color: "#15a04a" }}
                   ></i>
                 </div>
@@ -147,7 +147,7 @@ const Service = () => {
               >
                 <div className="icon flex-shrink-0">
                   <i
-                    className="bi bi-controller"
+                    className="bi bi-circle-half"
                     style={{ color: "#f5cf13" }}
                   ></i>
                 </div>
@@ -179,7 +179,7 @@ const Service = () => {
               >
                 <div className="icon flex-shrink-0">
                   <i
-                    className="bi bi-universal-access-circle"
+                    className="bi bi-h-circle"
                     style={{ color: "#1335f5" }}
                   ></i>
                 </div>

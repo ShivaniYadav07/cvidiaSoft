@@ -36,8 +36,8 @@ const ClientList = () => {
           <div className="clients-slider swiper">
             <Swiper
               modules={[Autoplay]}
-              //spaceBetween={15}
-              //slidesPerView={6}
+              // spaceBetween={15}
+              // slidesPerView={6}
               autoplay={{
                 delay: 1500,
                 disableOnInteraction: true,

@@ -20,7 +20,7 @@ const ServiceList = () => {
             >
               <div className="single-service">
                 <div className="icon flex-shrink-0">
-                  <i className="bi bi-book" style={{ color: "#f57813" }}></i>
+                  <i  className="bi bi-laptop-fill" style={{ color: "#f57813" }}></i>
                 </div>
                 <div>
                   <h4 className="title">
@@ -49,7 +49,7 @@ const ServiceList = () => {
               <div className="single-service">
                 <div className="icon flex-shrink-0">
                   <i
-                    className="bi bi-collection-play"
+                    className="bi bi-headset-vr"
                     style={{ color: "#15a04a" }}
                   ></i>
                 </div>
@@ -80,7 +80,7 @@ const ServiceList = () => {
               <div className="single-service">
                 <div className="icon flex-shrink-0">
                   <i
-                    className="bi bi-controller"
+                    className="bi bi-circle-half"
                     style={{ color: "#f5cf13" }}
                   ></i>
                 </div>
@@ -110,7 +110,7 @@ const ServiceList = () => {
               <div className="single-service">
                 <div className="icon flex-shrink-0">
                   <i
-                    className="bi bi-universal-access-circle"
+                    className="bi bi-h-circle"
                     style={{ color: "#1335f5" }}
                   ></i>
                 </div>
