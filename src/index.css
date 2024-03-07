@@ -631,7 +631,7 @@ section {
 .hero {
 position: relative;
     padding: 180px 0 100px 0;
-    background: var(--primary);
+    background: #0a758841;
 }
 
 .hero .shape {
