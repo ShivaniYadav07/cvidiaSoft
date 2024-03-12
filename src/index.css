@@ -229,7 +229,7 @@ section {
 
 .breadcrumbs:before {
   content: "";
-  background-color: rgba(9, 90, 110, 0.9);  
+  background-color: #0a75888f;  
   position: absolute;
   inset: 0;
 }
@@ -376,7 +376,7 @@ section {
 }
 
 .header.sticked {
-  background: var(--primary);
+  background: #0a758880;
   padding: 12px 0;
 }
 
@@ -630,17 +630,30 @@ section {
 
 .hero {
 position: relative;
+width: 100%;
+  height: 100vh;
+  overflow: hidden;
     padding: 180px 0 100px 0;
-    background: #0a758841;
+    background: #0a75888a;
+}
+.shape {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
 }
 
-.hero .shape {
+
+/* .hero .shape {
     position: absolute;
     bottom: 0;
     width: 100%;
     height: 350px;
 	
-}
+} */
 
 
 /*.hero {
@@ -780,11 +793,12 @@ position: relative;
 
 @media only screen and (min-width: 768px) and (max-width: 991px), (max-width: 767px) {
   .hero .header-image {
-    display: none;
+    /* display: none; */
+    padding-top: 20px;
   }
   
   .hero .shape {
-    height: 100px;
+    height: 1000px;
   }
 }
 

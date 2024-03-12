@@ -1,5 +1,5 @@
 import React from "react";
-import shapeImg from "../img/img-wave2.png";
+import shapeImg from "../img/vibrant.mp4";
 import heroImg1 from "../img/header/hero-image-1.jpeg";
 import heroImg2 from "../img/header/hero-image-2.jpeg";
 import heroImg3 from "../img/header/hero-image-3.jpeg";
@@ -12,7 +12,9 @@ const Carousel = () => {
   return (
     <>
       <section id="hero" className="hero d-flex">
-        <img className="shape" src={shapeImg} alt="#" />
+        <video src={shapeImg} type="video/mp4" autoPlay className="shape" loop muted>
+        </video>
+
         <div className="container">
           <div
             className="row align-items-center"

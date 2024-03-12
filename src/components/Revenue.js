@@ -1,7 +1,7 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
 
-import dashboard from '../img/revenue-dashboard.jpg'
+import dashboard from '../img/service1.png'
 
 const Revenue = () => {
   return (
