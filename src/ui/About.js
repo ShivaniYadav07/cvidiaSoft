@@ -2,7 +2,7 @@ import React from 'react'
 import AOS from "aos";
 import '../../node_modules/aos/dist/aos.css'
 import about_img from '../img/about-image.jpg'
-// import manag_photo1 from '../img/team/Padmakumar.png';
+import manag_photo1 from '../img/team/R.png';
 // import manag_photo2 from '../img/team/Sundaramoorthy.png';
 import InnerHeaderBanner from '../components/InnerHeaderBanner';
 import InnerHeader from '../components/InnerHeader';
@@ -32,10 +32,11 @@ const About = () => {
                   <img src={about_img} className="img-fluid" alt="Helping Clients achieve their Vision" title="Helping Clients achieve their Vision" />
                </div>
                <div className="col-lg-6">
-                  <p> When we started Cvidia company, we knew we would be working together with our mobile carrier clients to help increase their top-line revenue.</p>
-                  <p> We came up with the name Symbiotic because the definition of a symbiotic relationship is one in which organisms, people, or things exist together in a way that benefits them all. As our stated mission suggest, we exist to benefit our mobile carrier clients by increasing their top line revenue.</p>
-                  <p> Since then, Symbiotic has seen unprecedented growth and is one of the largest and fastest growing VAS companies in India. We have generated multi-million dollars in revenue for our clients and currently service over 20 million customers and growing.</p>
-                  <p> Our determination to help our clients succeed is only one facet of Symbiotic. When we started Symbiotic, we wanted to create a company that not only succeeded financially, we strive to take care of our employees, and to give back to our community. That is why Symbiotic donates a portion of every dollar we earn to make a difference in this world.</p>
+                  <p> Cvidia can offer custom website development services tailored to the unique needs of each client. Whether it's creating a professional portfolio site for freelancers or designing an e-commerce platform for businesses, Cvidia's expertise ensures that clients receive a visually stunning and user-friendly website that aligns with their brand identity and objectives.</p>
+                  <p> Leveraging their expertise in VFX and graphics, Cvidia can enhance clients' websites with captivating visual elements, animations, and multimedia content. From dynamic hero banners to immersive user interfaces, Cvidia's creative solutions elevate the overall look and feel of clients' websites, leaving a lasting impression on visitors.</p>
+                  <p>Cvidia ensures that clients' websites are optimized for seamless viewing across various devices and screen sizes. By implementing responsive design principles, Cvidia guarantees a consistent and engaging user experience, whether visitors are accessing the website on desktops, tablets, or smartphones.</p>
+                  <p> Cvidia offers training and ongoing support to clients, empowering them to manage and update their websites independently. Whether it's providing tutorials on using the CMS or offering technical assistance, Cvidia ensures that clients have the knowledge and resources they need to succeed.
+</p>
                </div>
             </div>
          </div>
@@ -50,7 +51,7 @@ const About = () => {
                         <div className="col-xl-12">
                            <div className="card-body">
                               <h4 className="card-title"> Vision</h4>
-                              <p>To become world's leading telecom company for value added services and create an outstanding value for customers and stake holders.</p>
+                              <p> Our vision is to be the premier platform where individuals and organizations can turn their ideas into reality, showcase their talents, and connect with opportunities.</p>
                            </div>
                         </div>
                      </div>
@@ -63,7 +64,7 @@ const About = () => {
                         <div className="col-xl-12">
                            <div className="card-body">
                               <h4 className="card-title"> Mission</h4>
-                              <p>To anticipate the need of telecom consumers and deliver outstanding products those are value for money.</p>
+                              <p>Our mission at Cvidia is to empower freelancers, businesses, and creatives by providing them with exceptional website development, VFX, and graphics solutions.</p>
                            </div>
                         </div>
                      </div>
@@ -76,7 +77,7 @@ const About = () => {
                         <div className="col-xl-12">
                            <div className="card-body">
                               <h4 className="card-title">Our Values</h4>
-                              <p> Our business is driven by our consumer focus, creativity, resourcefulness, and entrepreneurial spirit. We are an inspired diverse team, we respect and value everyone's contribution.</p>
+                              <p> Our business is driven by our excellence, focus, creativity,  integrity,collaboration, and innovation. We are an inspired diverse team, we respect and value everyone's contribution.</p>
                            </div>
                         </div>
                      </div>
@@ -91,17 +92,38 @@ const About = () => {
          <div className="container">
             <div className="section-header">
                <h2>Our Team</h2>
-               <p>Leveraging their vast experience within the Telecom value added services industry, Symbiotic's leadership team is dedicated to meet and exceed customer expectations with innovative and cost-effective solutions, industry know-how and unmatched services.</p>
+               <p>At Cvidia, our team is the heart and soul of our organization, comprised of talented individuals who are passionate about technology, creativity, and innovation. With diverse backgrounds and expertise in web development, VFX, and graphics, our team brings a wealth of knowledge and experience to every project we undertake.</p>
             </div>
             <div className="row member d-flex align-items-center ">
                <div className="col-md-2">
-                  <div className="pic"></div>
+                  <div className="pic">
+                     <img src={manag_photo1} alt='team'/>
+                  </div>
                </div>
                <div className="col-md-10">
                   <div className="member-info">
-                     <h4>John deo</h4>
-                     <span>Co-Founder & Director</span>
-                     <p>Sundar is a visionary and entrepreneur in his own right. He has worked with IT and Engineering majors before entering the telecom business. He has over 14 years of management experience with IT & Engineering majors and has significant global experience and also an expert in corporate alliance.
+                     <h4>Aasif</h4>
+                     <span>Co-Founder</span>
+                     <p>Aasif is a visionary and entrepreneur in his own right. He has worked with IT and Engineering majors before. He has over 5 years of management experience with IT & Engineering majors and has significant outstanding experience and also an expert in corporate alliance.
+                     </p>
+                     <div className="social">
+                     <Link to ="https://www.google.com"><i className="bi bi-twitter"></i></Link>                
+                     <Link to ="https://www.google.com"> <i className="bi bi-linkedin"></i> </Link>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <div className="row member d-flex align-items-center mt-4 ">
+               <div className="col-md-2">
+                  <div className="pic">
+                  <img src={manag_photo1} alt='team' />
+                  </div>
+               </div>
+               <div className="col-md-10">
+                  <div className="member-info">
+                     <h4>Aatif</h4>
+                     <span>Graphic Designer</span>
+                     <p>Aatif is a passionate graphic designer with the experience of ... years.
                      </p>
                      <div className="social">
                      <Link to ="https://www.google.com"><i className="bi bi-twitter"></i></Link>                
@@ -116,10 +138,10 @@ const About = () => {
                </div>
                <div className="col-md-10">
                   <div className="member-info">
-                     <h4>John deo </h4>
-                     <span>Co-Founder & Director</span>
-                     <p>Sundar is a visionary and entrepreneur in his own right. He has worked with IT and Engineering majors before entering the telecom business. He has over 14 years of management experience with IT & Engineering majors and has significant global experience and also an expert in corporate alliance. </p>
-                     <p> Sundar has extensive multi-functional management experience in marketing, sales, business and corporate development and holds a Bachelors degree in  Electrical & Electronic Engineering.</p>
+                     <h4>Shivani Yadav</h4>
+                     <span>Web Developer</span>
+                     <p>Shivani is a visionary and a web developer in her own right with the experience of 2 years.</p>
+                     {/* <p> Sundar has extensive multi-functional management experience in marketing, sales, business and corporate development and holds a Bachelors degree in  Electrical & Electronic Engineering.</p> */}
                      <div className="social">
                         <Link to ="https://www.google.com"><i className="bi bi-twitter"></i></Link>                
                         <Link to ="https://www.google.com"> <i className="bi bi-linkedin" target="_blank"></i> </Link>

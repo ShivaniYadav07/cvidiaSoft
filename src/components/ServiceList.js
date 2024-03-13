@@ -29,10 +29,7 @@ const ServiceList = () => {
                     </Link>
                   </h4>
                   <p className="description">
-                    Education is the key to unlocking the golden door of
-                    freedom. Educational content are crucial as it is an
-                    investment in human capital that yields tremendous benefits
-                    to personal, social and economic development...
+                  Our team of seasoned developers combines technical prowess with creative flair to design and develop websites that not only look stunning but also function flawlessly across devices and platforms. From intuitive user interfaces to seamless navigation, we ensure that every aspect of your website is optimized for performance and user engagement...
                   </p>
                   <Link to="/services" className="btn-get-started">
                     Read More
@@ -60,10 +57,7 @@ const ServiceList = () => {
                     </Link>
                   </h4>
                   <p className="description">
-                    Our Entertainment content can keep the consumer engaged for
-                    hours if that’s what one is interested in. We have an
-                    impressive array of Content on Movies, Fashion, on Demand
-                    Videos and many more...
+                  As pioneers in immersive technology, we are dedicated to revolutionizing the way we experience and interact with digital content. Through cutting-edge VR experiences, we transport users to captivating virtual environments where they can explore, learn, and engage like never before...
                   </p>
                   <Link to="/services" className="btn-get-started">
                     Read More
@@ -91,10 +85,7 @@ const ServiceList = () => {
                     </Link>
                   </h4>
                   <p className="description">
-                    Get access to a bunch of games ranging from Action,
-                    Adventure, Arcade, Board, Cards, Casino ... and many to play
-                    on your device. If obvious choice for people whose idea of
-                    entertainment involves gaming as one...
+                  With a passion for creativity and a dedication to craftsmanship, our team of animators specializes in creating captivating visuals that resonate with audiences of all ages. From character animation that evokes emotions to mesmerizing motion graphics that convey complex information with clarity, our animation services span a wide range of styles and techniques...
                   </p>
                   <Link to="/services" className="btn-get-started">
                     Read More
@@ -121,10 +112,7 @@ const ServiceList = () => {
                     </Link>
                   </h4>
                   <p className="description">
-                    Learning a sport is fun and challenging... sports like
-                    football, cricket, Tennis, Badminton, Rugby, volleyball and
-                    many more as such has tutoring videos talks about the
-                    history of the game, rules, knack to learn...{" "}
+                  Our robust infrastructure and cutting-edge technology ensure lightning-fast load times, optimal performance, and maximum uptime for your website or application. With scalable hosting plans designed to grow with your business, we offer flexibility and peace of mind, allowing you to focus on what matters most—delivering exceptional experiences to your users...{" "}
                   </p>
                   <Link to="/services" className="btn-get-started">
                     Read More
