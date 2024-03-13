@@ -229,7 +229,7 @@ section {
 
 .breadcrumbs:before {
   content: "";
-  background-color: #0a75888f;  
+  background-color: #0a758857;  
   position: absolute;
   inset: 0;
 }
@@ -539,7 +539,7 @@ section {
     inset: 0;
     padding: 50px 0 10px 0;
     margin: 0;
-    background: #0a7588c0;
+    background: #0a7588e3;
     overflow-y: auto;
     transition: 0.3s;
     z-index: 9998;
@@ -634,7 +634,7 @@ width: 100%;
   height: 100vh;
   overflow: hidden;
     padding: 180px 0 100px 0;
-    background: #0a75888a;
+    /* background: #0a75888a; */
 }
 .shape {
   position: absolute;
@@ -1075,7 +1075,7 @@ width: 100%;
 # Call To Action Section
 --------------------------------------------------------------*/
 .facts {
- background: linear-gradient(rgba(12, 68, 82, 0.8), rgba(16, 117, 143, 0.8)), url("./img/cta-bg1.jpg") center center;
+ background: linear-gradient(rgba(12, 68, 82, -0.2), rgba(16, 117, 143, 0.8)), url("./img/cta-bg1.jpg") center center;
   background-size: cover;
   padding: 100px 0; 
 }

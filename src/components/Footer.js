@@ -50,6 +50,10 @@ const Footer = () => {
                   </li>
                   <li>
                     <i className="bi bi-dash"></i>
+                    <Link to ="/blogs">Blog</Link>
+                  </li>
+                  <li>
+                    <i className="bi bi-dash"></i>
                     <Link to="/careers">Careers</Link>
                   </li>
                   <li>

@@ -7,6 +7,7 @@ const Career = lazy(() => import("./ui/Career"));
 const Contact = lazy(() => import("./ui/Contact"));
 const About = lazy(() => import("./ui/About"));
 const Service = lazy(() => import("./ui/Service"));
+const Blog = lazy(() => import("./ui/Blog"));
 const NoPage = lazy(() => import("./layout/NoPage"));
 
 function App() {
@@ -19,6 +20,7 @@ function App() {
             <Route path="about" element={<About />} />
             <Route path="services" element={<Service />} />
             <Route path="careers" element={<Career />} />
+            <Route path='blogs' element={<Blog />}/>
             <Route path="contact" element={<Contact />} />
             <Route path="*" element={<NoPage />} />       
           </Routes>

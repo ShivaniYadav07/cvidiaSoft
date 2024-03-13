@@ -1,0 +1,29 @@
+import React from 'react'
+import Footer from '../components/Footer';
+import InnerHeaderBanner from '../components/InnerHeaderBanner';
+import InnerHeader from '../components/InnerHeader';
+import Blog_Img from "../img/blog.jpg"
+const Blog = () => {
+  return (
+<>
+<InnerHeader />
+   <InnerHeaderBanner name={"Blog"} img={Blog_Img} />
+<div id='main'>
+    <section>
+        <div className='blog' id='blog'>
+        <div className="container" data-aos="fade-up">
+        <div className="section-header">
+    <h2>Blogs Coming Soon...</h2>
+
+        </div>
+        </div>
+        </div>
+    </section>
+</div>
+
+   <Footer/>
+</>
+  )
+}
+
+export default Blog
