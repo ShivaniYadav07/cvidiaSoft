@@ -51,7 +51,7 @@ const Contact = () => {
     setErrors(validateValues(inputFields));
     setSubmitting(true);
 
-    emailjs.sendForm('service_k80xoyk', 'template_q6z4pl4', form.current, 'yV95_dZd7WA5uN3f7')
+    emailjs.sendForm('service_iravrzd', 'template_xgm3m7c', form.current, '6DOdQN5pcdeOLzuNE')
       .then((result) => {
          
       }, (error) => {
