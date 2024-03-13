@@ -384,7 +384,7 @@ section {
   margin-right: 6px;
   color: #fff;
   font: bold 2px;
-  height: 100px;
+  height: 50px;
 }
 
 /* .header .logo img {
@@ -2295,6 +2295,9 @@ background: var(--color-white);}
   padding-left: 50px !important;
   padding-top: 15px !important;
 }
+.management .member .pic{
+  text-align: center;
+}
 .management .member {
     padding: 25px  10px!important;
   }
@@ -2317,7 +2320,7 @@ background: var(--color-white);}
 }
 
 .management .member .member-info {
-  padding-left: 30px;
+  padding-left: 50px;
 }
 
 .management .member h4 {

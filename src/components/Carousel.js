@@ -1,9 +1,9 @@
 import React from "react";
 import shapeImg from "../img/vibrant.mp4";
-import heroImg1 from "../img/header/hero-image-1.jpeg";
-import heroImg2 from "../img/header/hero-image-2.jpeg";
-import heroImg3 from "../img/header/hero-image-3.jpeg";
-import heroImg4 from "../img/header/hero-image-4.jpeg";
+// import heroImg1 from "../img/header/hero-image-1.jpeg";
+// import heroImg2 from "../img/header/hero-image-2.jpeg";
+// import heroImg3 from "../img/header/hero-image-3.jpeg";
+// import heroImg4 from "../img/header/hero-image-4.jpeg";
 import { Link } from "react-router-dom";
 import '../../node_modules/react-modal-video/css/modal-video.css';
 
@@ -40,7 +40,7 @@ const Carousel = () => {
               </span> */}
               </div>
             </div>
-            <div className="col-lg-5 col-md-12 col-12">
+            {/* <div className="col-lg-5 col-md-12 col-12">
               <div className="header-image ">
                 <div
                   id="carouselExampleFade"
@@ -91,7 +91,7 @@ const Carousel = () => {
                   </div>
                 </div>
               </div>
-            </div>
+            </div> */}
           </div>
         </div>
       </section>

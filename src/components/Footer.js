@@ -89,10 +89,10 @@ const Footer = () => {
                  
                   eathel <br /> Laksar Road <br /> Haridwar, Uttarakhand - 247663. <br />
                   <br />
-                  <strong>Phone:</strong> +91 7017000014 <br />
+                  <strong>Phone:</strong> +91 8126537626 <br />
                   <strong>Email: </strong>
-                  <a href="mailto:info@symbioticinfo.com">                  
-                     cvidia@gmail.com
+                  <a href="mailto:info@cvidia.com">                  
+                     info@cvidia.com
                   </a> 
                   <br />
                 </address>

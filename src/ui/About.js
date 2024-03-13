@@ -1,9 +1,9 @@
 import React from 'react'
 import AOS from "aos";
 import '../../node_modules/aos/dist/aos.css'
-import about_img from '../img/about-image.jpg'
+import about_img from '../img/OIP.jpeg'
 import manag_photo1 from '../img/team/R.png';
-// import manag_photo2 from '../img/team/Sundaramoorthy.png';
+import manag_photo2 from '../img/team/women.png';
 import InnerHeaderBanner from '../components/InnerHeaderBanner';
 import InnerHeader from '../components/InnerHeader';
 import Footer from '../components/Footer';
@@ -134,7 +134,9 @@ const About = () => {
             </div>
             <div className="row member d-flex align-items-center mt-4">
                <div className="col-md-2">
-                  <div className="pic"></div>
+                  <div className="pic">
+                     <img src={manag_photo2} alt='team'/>
+                  </div>
                </div>
                <div className="col-md-10">
                   <div className="member-info">

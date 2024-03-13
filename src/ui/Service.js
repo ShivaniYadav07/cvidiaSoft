@@ -53,29 +53,11 @@ const Service = () => {
                 <div>
                   <h4 className="title"> Web Development </h4>
                   <p className="description">
-                    
-                    Education is the key to unlocking the golden door of
-                    freedom. Educational content are crucial as it is an
-                    investment in human capital that yields tremendous benefits
-                    to personal, social and economic development.
+                  In the realm of web development, Cvidia stands as a beacon of innovation and expertise. With a keen understanding of the ever-evolving digital landscape, we are committed to crafting bespoke online experiences that captivate audiences and drive business growth. Our team of seasoned developers combines technical prowess with creative flair to design and develop websites that not only look stunning but also function flawlessly across devices and platforms.
                   </p>
+                 
                   <p className="description">
-                    Our Educational Content spans K-12, Engineering across all
-                    disciplines, Soft skills, Skill Development, Vocational,
-                    Applied Sciences, Humanities .. etc.
-                  </p>
-                  <p className="description">
-                    
-                    we have Animated tutorials, offers practice exercises,
-                    Assessments, LIVE Tutor
-                  </p>
-                  <p className="description">
-                    
-                    <span className="fw-bold">
-                      K-12 Covers Maths, EVS, English, Physics, Chemistry,
-                      Biology, Skill Development covers Automobile, Civil,
-                      Electrical, Tailoring, Mobile Repair
-                    </span>
+                  
                     and more..
                   </p>
                 </div>
@@ -101,19 +83,11 @@ const Service = () => {
                 <div>
                   <h4 className="title"> Virtual Reality </h4>
                   <p className="description">
-                    Our Entertainment content can keep the consumer engaged for
-                    hours if that’s what one is interested in. We have an
-                    impressive array of
+                  Step into a world where reality transcends boundaries and imagination knows no limits with Cvidia's virtual reality (VR) solutions. As pioneers in immersive technology, we are dedicated to revolutionizing the way we experience and interact with digital content. Through cutting-edge VR experiences,
                     <span className="fw-bold">
-                      
-                      Content on Movies, Fashion, on Demand Videos
+                     we transport users to captivating virtual environments where they can explore, learn, and engage like never before...
                     </span>
                     and many more...
-                  </p>
-                  <p className="description">
-                    
-                    So every time a consumer needs enthralling content, ours is
-                    the way to go.
                   </p>
                 </div>
               </div>
@@ -154,14 +128,10 @@ const Service = () => {
                 <div>
                   <h4 className="title"> Animations </h4>
                   <p className="description">
-                    Get access to a bunch of games ranging from Action,
-                    Adventure, Arcade, Board, Cards, Casino ... and many to play
-                    on your device.
+                  At Cvidia, animation is more than just moving images—it's a powerful storytelling tool that breathes life into ideas and concepts. With a passion for creativity and a dedication to craftsmanship, our team of animators specializes in creating captivating visuals that resonate with audiences of all ages.
                   </p>
                   <p className="description">
-                    If obvious choice for people whose idea of entertainment
-                    involves gaming as one would with a console or a computer,
-                    then their search stops here.
+                  From character animation that evokes emotions to mesmerizing motion graphics that convey complex information with clarity, our animation services span a wide range of styles and techniques...
                   </p>
                 </div>
               </div>
@@ -186,12 +156,7 @@ const Service = () => {
                 <div>
                   <h4 className="title"> Hosting </h4>
                   <p className="description">
-                    Learning a sport is fun and challenging... sports like
-                    football, cricket, Tennis, Badminton, Rugby, volleyball and
-                    many more as such has tutoring videos talks about the
-                    history of the game, rules, knack to learn, skills to
-                    develop, details about the sport... so why to wait, let’s
-                    play the sport...
+                  In today's digital landscape, reliable hosting is the backbone of a successful online presence, and at Cvidia, we specialize in providing seamless hosting solutions tailored to meet your needs. Our robust infrastructure and cutting-edge technology ensure lightning-fast load times, optimal performance, and maximum uptime for your website or application...
                   </p>
                 </div>
               </div>
