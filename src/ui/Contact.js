@@ -3,7 +3,7 @@ import InnerHeaderBanner from "../components/InnerHeaderBanner";
 import InnerHeader from "../components/InnerHeader";
 import Footer from "../components/Footer";
 import contactHeader from "../img/contact-header.jpg";
-import emailjs from 'emailjs-com'
+// import emailjs from 'emailjs-com'
 
 
 
@@ -46,23 +46,42 @@ const Contact = () => {
     setInputFields({ ...inputFields, [event.target.name]: event.target.value });
   };
 
-  const handleSubmit = (event) => {
-    event.preventDefault();
+  const handleSubmit = async (e) => {
+    e.preventDefault();
     setErrors(validateValues(inputFields));
     setSubmitting(true);
-
-    emailjs.sendForm('service_iravrzd', 'template_xgm3m7c', form.current, '6DOdQN5pcdeOLzuNE')
-      .then((result) => {
-         
-      }, (error) => {
-          console.log(error.text);
+    try {
+      const response = await fetch('http://localhost:3000/sendemail', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(inputFields),
       });
-      //nputRef.current.value = ''; 
-      setInputFields({username: "",
-      email: "",
-      subject: "",
-      message: ""})
+      const data = await response.json();
+      console.log(data);
+    } catch (error) {
+      console.error('Error:', error);
+    }
   };
+
+  // const handleSubmit = (event) => {
+  //   event.preventDefault();
+  //   setErrors(validateValues(inputFields));
+  //   setSubmitting(true);
+
+  //   emailjs.sendForm('service_iravrzd', 'template_xgm3m7c', form.current, '6DOdQN5pcdeOLzuNE')
+  //     .then((result) => {
+         
+  //     }, (error) => {
+  //         console.log(error.text);
+  //     });
+  //     //nputRef.current.value = ''; 
+  //     setInputFields({username: "",
+  //     email: "",
+  //     subject: "",
+  //     message: ""})
+  // };
 
   const finishSubmit = () => {
     console.log(inputFields);   
