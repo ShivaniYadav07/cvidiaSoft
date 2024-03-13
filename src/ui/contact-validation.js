@@ -98,8 +98,8 @@ const Contact = () => {
                   <div>
                     <h4>Email:</h4>
                     <p>
-                      <a href="mailto:info@symbioticinfo.com">
-                        cvidia@gmail.com
+                      <a href="mailto:info@cvidia.com">
+                      info@cvidia.com
                       </a>
                     </p>
                   </div>
@@ -109,7 +109,7 @@ const Contact = () => {
                   <i className="bi bi-phone flex-shrink-0"></i>
                   <div>
                     <h4>Call:</h4>
-                    <p>+91 7017000014</p>
+                    <p>+91 8126537626</p>
                   </div>
                 </div>
               </div>

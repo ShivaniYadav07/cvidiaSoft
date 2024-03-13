@@ -53,7 +53,7 @@ const Career = () => {
                 </p>
                 <div className="content">
                   <blockquote>
-                    <p> Please send your resumes to <a href="mailto:cvidia@gmail.com"> info@cvidia.com
+                    <p> Please send your resumes to <a href="mailto:info@cvidia.com"> info@cvidia.com
                       </a>
                     </p>
                   </blockquote>
