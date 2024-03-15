@@ -1,9 +1,9 @@
 import React from "react";
 import careerHeader from "../img/blog-header.jpg";
 import noData from "../img/no-data.jpg";
-import InnerHeaderBanner from "../components/InnerHeaderBanner";
-import InnerHeader from "../components/InnerHeader";
-import Footer from "../components/Footer";
+import InnerHeaderBanner from "../components/InnerHeaderBanner.js";
+import InnerHeader from "../components/InnerHeader.js";
+import Footer from "../components/Footer.js";
 import { Link } from "react-router-dom";
 
 const NoPage = () => {

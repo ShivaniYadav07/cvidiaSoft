@@ -1,11 +1,11 @@
 import React from "react";
-import InnerHeader from "../components/InnerHeader";
-import Footer from "../components/Footer";
-import Carousel from "../components/Carousel";
-import ClientList from "../components/ClientList";
-import Facts from "../components/Facts";
-import ServiceList from "../components/ServiceList";
-import Revenue from "../components/Revenue";
+import InnerHeader from "../components/InnerHeader.js";
+import Footer from "../components/Footer.js";
+import Carousel from "../components/Carousel.js";
+import ClientList from "../components/ClientList.js";
+import Facts from "../components/Facts.js";
+import ServiceList from "../components/ServiceList.js";
+import Revenue from "../components/Revenue.js";
 
 const Home = () => {
   return (

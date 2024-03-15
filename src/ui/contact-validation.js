@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
-import InnerHeaderBanner from "../components/InnerHeaderBanner";
-import InnerHeader from "../components/InnerHeader";
-import Footer from "../components/Footer";
+import InnerHeaderBanner from "../components/InnerHeaderBanner.js";
+import InnerHeader from "../components/InnerHeader.js";
+import Footer from "../components/Footer.js";
 import contactHeader from "../img/contact-header.jpg";
 
 const Contact = () => {

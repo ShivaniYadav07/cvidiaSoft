@@ -1,7 +1,7 @@
 import React from 'react'
-import Footer from '../components/Footer';
-import InnerHeaderBanner from '../components/InnerHeaderBanner';
-import InnerHeader from '../components/InnerHeader';
+import Footer from '../components/Footer.js';
+import InnerHeaderBanner from '../components/InnerHeaderBanner.js';
+import InnerHeader from '../components/InnerHeader.js';
 import Blog_Img from "../img/blog.jpg"
 const Blog = () => {
   return (

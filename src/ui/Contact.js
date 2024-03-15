@@ -1,102 +1,74 @@
-import React, { useEffect, useState,useRef } from "react";
-import InnerHeaderBanner from "../components/InnerHeaderBanner";
-import InnerHeader from "../components/InnerHeader";
-import Footer from "../components/Footer";
-import contactHeader from "../img/contact-header.jpg";
-// import emailjs from 'emailjs-com'
-
-
+import React, { useState, useRef } from 'react';
+import InnerHeaderBanner from '../components/InnerHeaderBanner.js';
+import InnerHeader from '../components/InnerHeader.js';
+import Footer from '../components/Footer.js';
+import contactHeader from '../img/contact-header.jpg';
+import axios from 'axios';
 
 const Contact = () => {
-  const form = useRef();
-  const inputRef = useRef(null);
-
-
   const [inputFields, setInputFields] = useState({
-    username: "",
-    email: "",
-    subject: "",
-    message: "",
+    username: '',
+    email: '',
+    subject: '',
+    message: '',
   });
   const [errors, setErrors] = useState({});
   const [submitting, setSubmitting] = useState(false);
 
-  const { username, email, subject, message } = inputFields;
+  const usernameRef = useRef();
+  const emailRef = useRef();
+  const subjectRef = useRef();
+  const messageRef = useRef();
 
   const validateValues = (inputValues) => {
     let errors = {};
 
-    if (inputValues.username.length < 2) {
-      errors.username = "userName is too short";
+    if (inputValues.username.length < 3) {
+      errors.username = 'Username should be at least 3 characters long';
     }
     if (inputValues.email.length < 5) {
-      errors.email = "Email is too short";
+      errors.email = 'Enter valid email id';
     }
     if (inputValues.subject.length < 5) {
-      errors.subject = "Subject is too short";
+      errors.subject = 'Subject should be at least 5 characters long';
     }
     if (inputValues.message.length < 10) {
-      errors.message = "Subject is too short";
+      errors.message = 'Message should be at least 10 characters long';
     }
 
     return errors;
   };
 
   const handleChange = (event) => {
-    setInputFields({ ...inputFields, [event.target.name]: event.target.value });
+    const { name, value } = event.target;
+    setInputFields((prevState) => ({
+      ...prevState,
+      [name]: value,
+    }));
   };
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    setErrors(validateValues(inputFields));
+    const errors = validateValues(inputFields);
+    setErrors(errors);
     setSubmitting(true);
-    try {
-      const response = await fetch('http://localhost:3000/sendemail', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify(inputFields),
-      });
-      const data = await response.json();
-      console.log(data);
-    } catch (error) {
-      console.error('Error:', error);
+
+    if (Object.keys(errors).length === 0) {
+      try {
+        const response = await axios.post('http://localhost:3000/sendemail', inputFields);
+        console.log(response.data);
+      } catch (error) {
+        console.error('Error:', error);
+      }
     }
   };
 
-  // const handleSubmit = (event) => {
-  //   event.preventDefault();
-  //   setErrors(validateValues(inputFields));
-  //   setSubmitting(true);
-
-  //   emailjs.sendForm('service_iravrzd', 'template_xgm3m7c', form.current, '6DOdQN5pcdeOLzuNE')
-  //     .then((result) => {
-         
-  //     }, (error) => {
-  //         console.log(error.text);
-  //     });
-  //     //nputRef.current.value = ''; 
-  //     setInputFields({username: "",
-  //     email: "",
-  //     subject: "",
-  //     message: ""})
-  // };
-
-  const finishSubmit = () => {
-    console.log(inputFields);   
-  };
-
-  useEffect(() => {
-    if (Object.keys(errors).length === 0 && submitting) {
-      finishSubmit();
-      }
-  });
+  const { username, email, subject, message } = inputFields;
 
   return (
     <>
       <InnerHeader />
-      <InnerHeaderBanner name={"Contact Us"} img={contactHeader} />
+      <InnerHeaderBanner name={'Contact Us'} img={contactHeader} />
       <main id="main">
         <section id="contact" className="contact">
           <div className="container position-relative" data-aos="fade-up">
@@ -112,8 +84,7 @@ const Contact = () => {
                     <h4>Location:</h4>
                     <h5>India:</h5>
                     <p>
-                      eathel, Laksar Road <br /> Haridwar,
-                      Uttarakhand - 247663.
+                      eathel, Laksar Road <br /> Haridwar, Uttarakhand - 247663.
                     </p>
                   </div>
                 </div>
@@ -123,9 +94,7 @@ const Contact = () => {
                   <div>
                     <h4>Email:</h4>
                     <p>
-                      <a href="mailto:info@cvidia.com">
-                      info@cvidia.com
-                      </a>
+                      <a href="mailto:info@cvidia.com">info@cvidia.com</a>
                     </p>
                   </div>
                 </div>
@@ -140,10 +109,11 @@ const Contact = () => {
               </div>
 
               <div className="col-lg-6" data-aos="fade-up" data-aos-delay="250">
-                <form ref={form} className="php-email-form" onSubmit={handleSubmit}>
+                <form className="php-email-form" onSubmit={handleSubmit}>
                   <div className="row">
                     <div className="col-md-6 form-group">
-                      <input  ref={inputRef}
+                      <input
+                        ref={usernameRef}
                         onChange={handleChange}
                         value={username}
                         type="text"
@@ -151,17 +121,16 @@ const Contact = () => {
                         className="form-control"
                         placeholder="Your Name"
                         style={{
-                          border: errors.username ? "1px solid red" : null,
+                          border: errors.username ? '1px solid red' : null,
                         }}
                       />
                       {errors.username ? (
-                        <small className="error">
-                          Username should be at least 3 characters long
-                        </small>
+                        <small className="error">Username should be at least 3 characters long</small>
                       ) : null}
                     </div>
                     <div className="col-md-6 form-group mt-3 mt-md-0">
-                      <input ref={inputRef}
+                      <input
+                        ref={emailRef}
                         onChange={handleChange}
                         value={email}
                         type="email"
@@ -169,33 +138,30 @@ const Contact = () => {
                         name="email"
                         placeholder="E-mail"
                         style={{
-                          border: errors.email ? "1px solid red" : null,
+                          border: errors.email ? '1px solid red' : null,
                         }}
                       />
-                      {errors.email ? (
-                        <small className="error">Enter valid email id </small>
-                      ) : null}
+                      {errors.email ? <small className="error">Enter valid email id</small> : null}
                     </div>
                   </div>
                   <div className="form-group mt-3">
-                    <input 
-                   ref={inputRef}
+                    <input
+                      ref={subjectRef}
                       onChange={handleChange}
                       value={subject}
                       type="text"
                       className="form-control"
                       name="subject"
                       placeholder="Subject"
-                      style={{ border: errors.message ? "1px solid red" : null }}
+                      style={{ border: errors.message ? '1px solid red' : null }}
                     />
                     {errors.subject ? (
-                      <small className="error">
-                        Subject should be at least 5 characters long
-                      </small>
+                      <small className="error">Subject should be at least 5 characters long</small>
                     ) : null}
                   </div>
                   <div className="form-group mt-3">
-                    <textarea  ref={inputRef}
+                    <textarea
+                      ref={messageRef}
                       onChange={handleChange}
                       value={message}
                       className="form-control"
@@ -203,21 +169,17 @@ const Contact = () => {
                       rows="5"
                       placeholder="Message"
                       style={{
-                        border: errors.message ? "1px solid red" : null,
+                        border: errors.message ? '1px solid red' : null,
                       }}
                     ></textarea>
                     {errors.message ? (
-                      <small className="error">
-                        message should be at least 10 characters long
-                      </small>
+                      <small className="error">Message should be at least 10 characters long</small>
                     ) : null}
                   </div>
 
                   <p className="text-center">
                     {Object.keys(errors).length === 0 && submitting ? (
-                      <div className="alert alert-success p-2 ">
-                        Successfully submitted ✓
-                      </div>
+                      <div className="alert alert-success p-2">Successfully submitted ✓</div>
                     ) : null}
                   </p>
 

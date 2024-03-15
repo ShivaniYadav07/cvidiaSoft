@@ -4,9 +4,9 @@ import '../../node_modules/aos/dist/aos.css'
 import about_img from '../img/OIP.jpeg'
 import manag_photo1 from '../img/team/R.png';
 import manag_photo2 from '../img/team/women.png';
-import InnerHeaderBanner from '../components/InnerHeaderBanner';
-import InnerHeader from '../components/InnerHeader';
-import Footer from '../components/Footer';
+import InnerHeaderBanner from '../components/InnerHeaderBanner.js';
+import InnerHeader from '../components/InnerHeader.js';
+import Footer from '../components/Footer.js';
 import { Link } from 'react-router-dom';
 import abtHeader from '../img/about-header.jpg'
 import { useEffect } from 'react';

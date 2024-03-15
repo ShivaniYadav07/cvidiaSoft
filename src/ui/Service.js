@@ -4,9 +4,9 @@ import entertainment from "../img/vr1.png";
 import games from "../img/anim.jpeg";
 import sports from "../img/hosting.png";
 
-import InnerHeaderBanner from "../components/InnerHeaderBanner";
-import InnerHeader from "../components/InnerHeader";
-import Footer from "../components/Footer";
+import InnerHeaderBanner from "../components/InnerHeaderBanner.js";
+import InnerHeader from "../components/InnerHeader.js";
+import Footer from "../components/Footer.js";
 import serviceHeader from '../img/services-header.jpg'
 
 const Service = () => {

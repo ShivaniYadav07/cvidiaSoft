@@ -1,14 +1,14 @@
 import { BrowserRouter as Router, Routes, Route, } from "react-router-dom";
 import { lazy, Suspense } from "react";
 import "../node_modules/bootstrap/dist/css/bootstrap.css";
-import Preloader from "./layout/Preloader";
-const Home = lazy(() => import("./ui/Home"));
-const Career = lazy(() => import("./ui/Career"));
-const Contact = lazy(() => import("./ui/Contact"));
-const About = lazy(() => import("./ui/About"));
-const Service = lazy(() => import("./ui/Service"));
-const Blog = lazy(() => import("./ui/Blog"));
-const NoPage = lazy(() => import("./layout/NoPage"));
+import Preloader from "./layout/Preloader.js";
+const Home = lazy(() => import("./ui/Home.js"));
+const Career = lazy(() => import("./ui/Career.js"));
+const Contact = lazy(() => import("./ui/Contact.js"));
+const About = lazy(() => import("./ui/About.js"));
+const Service = lazy(() => import("./ui/Service.js"));
+const Blog = lazy(() => import("./ui/Blog.js"));
+const NoPage = lazy(() => import("./layout/NoPage.js"));
 
 function App() {
   return (

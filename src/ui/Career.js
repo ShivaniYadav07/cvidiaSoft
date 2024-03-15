@@ -1,9 +1,9 @@
 import React from "react";
 import career from "../img/careers_banner.png";
 import careerHeader from "../img/careers.jpg";
-import InnerHeaderBanner from "../components/InnerHeaderBanner";
-import InnerHeader from "../components/InnerHeader";
-import Footer from "../components/Footer";
+import InnerHeaderBanner from "../components/InnerHeaderBanner.js";
+import InnerHeader from "../components/InnerHeader.js";
+import Footer from "../components/Footer.js";
 
 const Career = () => {
   return (
