@@ -1,10 +1,9 @@
-import React, { useState, Suspense } from 'react';
+import React, { useState } from 'react';
 import InnerHeaderBanner from '../components/InnerHeaderBanner.js';
 import InnerHeader from '../components/InnerHeader.js';
 import Footer from '../components/Footer.js';
 import contactHeader from '../img/contact-header.jpg';
 import axios from 'axios';
-import Preloader from '../layout/Preloader.js'
 
 const Contact = () => {
 
@@ -220,7 +219,7 @@ const Contact = () => {
 
                   <div className="text-center">
                     <button className="btn btn-primary" type="submit">
-                    {submitting ? "Send message" : "Submitting..."}
+                    {submitting ? "Submitting..." : "Send message"}
                     </button>
                   </div>
                 </form>
