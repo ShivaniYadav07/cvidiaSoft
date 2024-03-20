@@ -121,7 +121,7 @@ const About = () => {
                </div>
                <div className="col-md-10">
                   <div className="member-info">
-                     <h4>Aatif</h4>
+                     <h4>Ayan Ansari</h4>
                      <span>Graphic Designer</span>
                      <p>Aatif is a passionate graphic designer with the experience of ... years.
                      </p>
