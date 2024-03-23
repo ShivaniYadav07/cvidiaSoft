@@ -13,7 +13,7 @@ const Blog = () => {
         <div className='blog' id='blog'>
         <div className="container" data-aos="fade-up">
         <div className="section-header">
-    <h2>Blogs Coming Soon...</h2>
+    <h2>Blogs will Coming Soon...</h2>
 
         </div>
         </div>
