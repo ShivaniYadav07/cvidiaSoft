@@ -15,8 +15,8 @@ const Service = () => {
       <InnerHeader />
       <InnerHeaderBanner name={"Services"} img = {serviceHeader}/>
       <main id="main">
-        <section id="services-list" className="services-list">
-          <div className="container" data-aos="fade-up">
+        <section id="services-list" className="services-list" >
+          <div className="container" data-aos="fade-up" >
             <div className="section-header">
               <h2>
                 We are a
@@ -27,7 +27,6 @@ const Service = () => {
 
             <div
               className="row gy-5 pt-5 align-items-center"
-              id="webdevelopment-content"
             >
               <div
                 className="col-lg-5 col-md-6 service-item"

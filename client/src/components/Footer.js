@@ -67,7 +67,7 @@ const Footer = () => {
                 <ul>
                   <li>
                     <i className="bi bi-dash"></i>
-                    <HashLink smooth to ="/services/#webdevelopment-content">
+                    <HashLink smooth to ="/services/#services-list">
                       Web Development
                     </HashLink>
                   </li>
