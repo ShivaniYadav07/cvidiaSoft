@@ -108,7 +108,7 @@ const Contact = () => {
                     <h4>Location:</h4>
                     <h5>India:</h5>
                     <p>
-                      eathel, Laksar Road <br /> Haridwar, Uttarakhand - 247663.
+                    Office No. 44, Ground Floor, <br/> Aithal buzurg <br />Laksar, Haridwar, Uttarakhand - 247663.
                     </p>
                   </div>
                 </div>

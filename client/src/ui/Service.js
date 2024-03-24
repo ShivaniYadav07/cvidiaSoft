@@ -27,7 +27,7 @@ const Service = () => {
 
             <div
               className="row gy-5 pt-5 align-items-center"
-              id="Educational-content"
+              id="webdevelopment-content"
             >
               <div
                 className="col-lg-5 col-md-6 service-item"
@@ -38,7 +38,7 @@ const Service = () => {
                   src={education}
                   className="img-fluid"
                   alt=""
-                  title="Educational-content"
+                  title="webdevelopment-content"
                 />
               </div>
 
@@ -66,7 +66,7 @@ const Service = () => {
           </div>
         </section>
 
-        <section className="services-list light-bg" id="Entertainment-content">
+        <section className="services-list light-bg" id="VR-content">
           <div className="container" data-aos="fade-up">
             <div className="row gy-5 align-items-center ">
               <div
@@ -104,7 +104,7 @@ const Service = () => {
         </section>
 
         <section className="services-list ">
-          <div className="container" id="Games">
+          <div className="container" id="animation">
             <div className="row gy-5  align-items-center">
               <div
                 className="col-lg-5 col-md-6 service-item "
@@ -139,7 +139,7 @@ const Service = () => {
           </div>
         </section>
 
-        <section className="services-list light-bg" id="Sports">
+        <section className="services-list light-bg" id="hosting">
           <div className="container">
             <div className="row gy-5 align-items-center">
               <div

@@ -1,5 +1,5 @@
 import React from "react";
-import { Link } from "react-router-dom";
+import { HashLink } from "react-router-hash-link";
 
 const ServiceList = () => {
   return (
@@ -24,16 +24,16 @@ const ServiceList = () => {
                 </div>
                 <div>
                   <h4 className="title">
-                    <Link to="/ervices" className="stretched-link">
+                    <HashLink smooth to="/services/#webdevelopment-content" className="stretched-link">
                       Web Development{" "}
-                    </Link>
+                    </HashLink>
                   </h4>
                   <p className="description">
                   Our team of seasoned developers combines technical prowess with creative flair to design and develop websites that not only look stunning but also function flawlessly across devices and platforms. From intuitive user interfaces to seamless navigation, we ensure that every aspect of your website is optimized for performance and user engagement...
                   </p>
-                  <Link to="/services" className="btn-get-started">
+                  <HashLink smooth to="/services/#webdevelopment-content" className="btn-get-started">
                     Read More
-                  </Link>
+                  </HashLink>
                 </div>
               </div>
             </div>
@@ -52,16 +52,16 @@ const ServiceList = () => {
                 </div>
                 <div>
                   <h4 className="title">
-                    <Link to="/services" className="stretched-link">
+                    <HashLink to="/services/#VR-content" className="stretched-link">
                       Virtual Reality
-                    </Link>
+                    </HashLink>
                   </h4>
                   <p className="description">
                   As pioneers in immersive technology, we are dedicated to revolutionizing the way we experience and interact with digital content. Through cutting-edge VR experiences, we transport users to captivating virtual environments where they can explore, learn, and engage like never before...
                   </p>
-                  <Link to="/services" className="btn-get-started">
+                  <HashLink to="/services/#VR-content" className="btn-get-started">
                     Read More
-                  </Link>
+                  </HashLink>
                 </div>
               </div>
             </div>
@@ -80,16 +80,16 @@ const ServiceList = () => {
                 </div>
                 <div>
                   <h4 className="title">
-                    <Link to="/services" className="stretched-link">
+                    <HashLink to="/services/#animation" className="stretched-link">
                       Animations{" "}
-                    </Link>
+                    </HashLink>
                   </h4>
                   <p className="description">
                   With a passion for creativity and a dedication to craftsmanship, our team of animators specializes in creating captivating visuals that resonate with audiences of all ages. From character animation that evokes emotions to mesmerizing motion graphics that convey complex information with clarity, our animation services span a wide range of styles and techniques...
                   </p>
-                  <Link to="/services" className="btn-get-started">
+                  <HashLink to="/services/#animation" className="btn-get-started">
                     Read More
-                  </Link>
+                  </HashLink>
                 </div>
               </div>
             </div>
@@ -107,16 +107,16 @@ const ServiceList = () => {
                 </div>
                 <div>
                   <h4 className="title">
-                    <Link to="/services" className="stretched-link">
+                    <HashLink to="/services/#hosting" className="stretched-link" id="hosting">
                       Hosting{" "}
-                    </Link>
+                    </HashLink>
                   </h4>
                   <p className="description">
                   Our robust infrastructure and cutting-edge technology ensure lightning-fast load times, optimal performance, and maximum uptime for your website or application. With scalable hosting plans designed to grow with your business, we offer flexibility and peace of mind, allowing you to focus on what matters most—delivering exceptional experiences to your users...{" "}
                   </p>
-                  <Link to="/services" className="btn-get-started">
+                  <HashLink to="/services/#hosting" className="btn-get-started">
                     Read More
-                  </Link>
+                  </HashLink>
                 </div>
               </div>
             </div>

@@ -20,15 +20,15 @@ const Footer = () => {
                 Embark on a journey where virtual dreams seamlessly blend with digital realities, as we unleash the pinnacle of web excellence.
                 </p>
                 <div className="social-links d-flex  mt-3">
-                  <Link to="https://www.google.com" className="twitter">
+                  <Link to="#" className="twitter">
                     <i className="bi bi-twitter"></i>
                   </Link>
 
-                  <Link to="https://www.google.com" className="facebook">
+                  <Link to="#" className="facebook">
                     <i className="bi bi-facebook"></i>
                   </Link>
                   
-                  <Link to ="https://www.google.com" className="linkedin">
+                  <Link to ="#" className="linkedin">
                     <i className="bi bi-linkedin"></i>
                   </Link>
                 </div>
@@ -67,23 +67,23 @@ const Footer = () => {
                 <ul>
                   <li>
                     <i className="bi bi-dash"></i>
-                    <HashLink smooth to ="/services/#Educational-content">
+                    <HashLink smooth to ="/services/#webdevelopment-content">
                       Web Development
                     </HashLink>
                   </li>
                   <li>
                     <i className="bi bi-dash"></i>
-                    <HashLink smooth to ="/services/#Entertainment-content">
+                    <HashLink smooth to ="/services/#VR-content">
                       Virtual Reality
                     </HashLink>
                   </li>
                   <li>
                     <i className="bi bi-dash"></i>
-                    <HashLink smooth to="/services/#Games">Animations</HashLink>
+                    <HashLink smooth to="/services/#animation">Animations</HashLink>
                   </li>
                   <li>
                     <i className="bi bi-dash"></i>
-                    <HashLink smooth to ="/services/#Sports">Hosting</HashLink>
+                    <HashLink smooth to ="/services/#hosting">Hosting</HashLink>
                   </li>
                 </ul>
               </div>
@@ -91,7 +91,7 @@ const Footer = () => {
                 <h4>Contact Us</h4>
                 <address>
                  
-                  eathel <br /> Laksar Road <br /> Haridwar, Uttarakhand - 247663. <br />
+               Office No. 44, Ground Floor, <br/> Aithal buzurg <br />Laksar, Haridwar, <br/> Uttarakhand - 247663.
                   <br />
                   <strong>Phone:</strong> +91 8126537626 <br />
                   <strong>Email: </strong>
