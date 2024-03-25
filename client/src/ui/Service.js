@@ -1,8 +1,8 @@
 import React from "react";
-import education from "../img/service1.png";
-import entertainment from "../img/vr1.png";
-import games from "../img/anim.jpeg";
-import sports from "../img/hosting.png";
+import web from "../img/service1.png";
+import vr from "../img/vr1.png";
+import anim from "../img/anim.jpeg";
+import host from "../img/hosting.png";
 import InnerHeaderBanner from "../components/InnerHeaderBanner.js";
 import InnerHeader from "../components/InnerHeader.js";
 import Footer from "../components/Footer.js";
@@ -49,7 +49,7 @@ const Service = () => {
                 data-aos-delay="100"
               >
                 <img
-                  src={education}
+                  src={web}
                   className="img-fluid"
                   alt=""
                   title="webdevelopment-content"
@@ -111,7 +111,7 @@ const Service = () => {
                 data-aos="fade-up"
                 data-aos-delay="100"
               >
-                <img src={entertainment} className="img-fluid" alt="" />
+                <img src={vr} className="img-fluid" alt="" />
               </div>
             </div>
           </div>
@@ -125,7 +125,7 @@ const Service = () => {
                 data-aos="fade-up"
                 data-aos-delay="100"
               >
-                <img src={games} className="img-fluid" alt="" />
+                <img src={anim} className="img-fluid" alt="" />
               </div>
 
               <div
@@ -180,7 +180,7 @@ const Service = () => {
                 data-aos="fade-up"
                 data-aos-delay="100"
               >
-                <img src={sports} className="img-fluid" alt="" />
+                <img src={host} className="img-fluid" alt="" />
               </div>
             </div>
           </div>
@@ -204,7 +204,7 @@ const Service = () => {
               >
                 <div className="icon flex-shrink-0">
                   <i
-                    className="bi bi-circle-half"
+                    className="bi bi-app"
                     style={{ color: "#f5cf13" }}
                   ></i>
                 </div>
@@ -231,7 +231,7 @@ const Service = () => {
               >
                 <div className="icon flex-shrink-0">
                   <i
-                    className="bi bi-h-circle"
+                    className="bi bi-file-code"
                     style={{ color: "#1335f5" }}
                   ></i>
                 </div>
@@ -272,7 +272,7 @@ const Service = () => {
               >
                 <div className="icon flex-shrink-0">
                   <i
-                    className="bi bi-circle-half"
+                    className="bi bi-search-heart-fill"
                     style={{ color: "#f5cf13" }}
                   ></i>
                 </div>
@@ -299,7 +299,7 @@ const Service = () => {
               >
                 <div className="icon flex-shrink-0">
                   <i
-                    className="bi bi-h-circle"
+                    className="bi bi-film"
                     style={{ color: "#1335f5" }}
                   ></i>
                 </div>
@@ -350,7 +350,7 @@ dimension to the scenes.
               >
                 <div className="icon flex-shrink-0">
                   <i
-                    className="bi bi-circle-half"
+                    className="bi bi-align-center"
                     style={{ color: "#f5cf13" }}
                   ></i>
                 </div>
@@ -377,7 +377,7 @@ dimension to the scenes.
               >
                 <div className="icon flex-shrink-0">
                   <i
-                    className="bi bi-h-circle"
+                    className="bi bi-database-add"
                     style={{ color: "#1335f5" }}
                   ></i>
                 </div>
@@ -419,7 +419,7 @@ dimension to the scenes.
               >
                 <div className="icon flex-shrink-0">
                   <i
-                    className="bi bi-circle-half"
+                    className="bi bi-people-fill"
                     style={{ color: "#f5cf13" }}
                   ></i>
                 </div>
@@ -448,7 +448,7 @@ Contact us today to schedule a consultation and discover how our expertise can d
               >
                 <div className="icon flex-shrink-0">
                   <i
-                    className="bi bi-h-circle"
+                    className="bi bi-cloud"
                     style={{ color: "#1335f5" }}
                   ></i>
                 </div>
@@ -488,7 +488,7 @@ Contact us today to schedule a consultation and discover how our expertise can d
               >
                 <div className="icon flex-shrink-0">
                   <i
-                    className="bi bi-circle-half"
+                    className="bi bi-reception-4"
                     style={{ color: "#f5cf13" }}
                   ></i>
                 </div>
@@ -515,7 +515,7 @@ Contact us today to schedule a consultation and discover how our expertise can d
               >
                 <div className="icon flex-shrink-0">
                   <i
-                    className="bi bi-h-circle"
+                    className="bi bi-envelope-check-fill"
                     style={{ color: "#1335f5" }}
                   ></i>
                 </div>
@@ -555,7 +555,7 @@ Contact us today to schedule a consultation and discover how our expertise can d
               >
                 <div className="icon flex-shrink-0">
                   <i
-                    className="bi bi-circle-half"
+                    className="bi bi-file-minus"
                     style={{ color: "#f5cf13" }}
                   ></i>
                 </div>
@@ -582,7 +582,7 @@ Contact us today to schedule a consultation and discover how our expertise can d
               >
                 <div className="icon flex-shrink-0">
                   <i
-                    className="bi bi-h-circle"
+                    className="bi bi-bar-chart-fill"
                     style={{ color: "#1335f5" }}
                   ></i>
                 </div>
@@ -622,7 +622,7 @@ Contact us today to schedule a consultation and discover how our expertise can d
               >
                 <div className="icon flex-shrink-0">
                   <i
-                    className="bi bi-circle-half"
+                    className="bi bi-router"
                     style={{ color: "#f5cf13" }}
                   ></i>
                 </div>
@@ -649,7 +649,7 @@ Contact us today to schedule a consultation and discover how our expertise can d
               >
                 <div className="icon flex-shrink-0">
                   <i
-                    className="bi bi-h-circle"
+                    className="bi bi-badge-3d-fill"
                     style={{ color: "#1335f5" }}
                   ></i>
                 </div>
@@ -695,7 +695,7 @@ crafted to ensure they ft seamlessly into our environments.
               >
                 <div className="icon flex-shrink-0">
                   <i
-                    className="bi bi-circle-half"
+                    className="bi bi-camera-video-fill"
                     style={{ color: "#f5cf13" }}
                   ></i>
                 </div>
@@ -730,7 +730,7 @@ on the client’s needs...
               >
                 <div className="icon flex-shrink-0">
                   <i
-                    className="bi bi-h-circle"
+                    className="bi bi-file-earmark-image-fill"
                     style={{ color: "#1335f5" }}
                   ></i>
                 </div>
