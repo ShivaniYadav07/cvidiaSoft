@@ -170,6 +170,74 @@ const Service = () => {
             </div>
           </div>
         </section>
+
+        <section className="services-list ">
+          <div className="container" id="animation">
+            <div className="row gy-5  align-items-center">
+              <div
+                className="col-lg-5 col-md-6 service-item "
+                data-aos="fade-up"
+                data-aos-delay="100"
+              >
+                <img src={games} className="img-fluid" alt="" />
+              </div>
+
+              <div
+                className="col-lg-7 col-md-6 service-item"
+                data-aos="fade-up"
+                data-aos-delay="300"
+              >
+                <div className="icon flex-shrink-0">
+                  <i
+                    className="bi bi-circle-half"
+                    style={{ color: "#f5cf13" }}
+                  ></i>
+                </div>
+                <div>
+                  <h4 className="title"> Animations </h4>
+                  <p className="description">
+                  At Cvidia, animation is more than just moving images—it's a powerful storytelling tool that breathes life into ideas and concepts. With a passion for creativity and a dedication to craftsmanship, our team of animators specializes in creating captivating visuals that resonate with audiences of all ages.
+                  </p>
+                  <p className="description">
+                  From character animation that evokes emotions to mesmerizing motion graphics that convey complex information with clarity, our animation services span a wide range of styles and techniques...
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section className="services-list light-bg" id="hosting">
+          <div className="container">
+            <div className="row gy-5 align-items-center">
+              <div
+                className="col-lg-7 col-md-6 service-item"
+                data-aos="fade-up"
+                data-aos-delay="400"
+              >
+                <div className="icon flex-shrink-0">
+                  <i
+                    className="bi bi-h-circle"
+                    style={{ color: "#1335f5" }}
+                  ></i>
+                </div>
+                <div>
+                  <h4 className="title"> Hosting </h4>
+                  <p className="description">
+                  In today's digital landscape, reliable hosting is the backbone of a successful online presence, and at Cvidia, we specialize in providing seamless hosting solutions tailored to meet your needs. Our robust infrastructure and cutting-edge technology ensure lightning-fast load times, optimal performance, and maximum uptime for your website or application...
+                  </p>
+                </div>
+              </div>
+
+              <div
+                className="col-lg-5 col-md-6 service-item order-first order-sm-last"
+                data-aos="fade-up"
+                data-aos-delay="100"
+              >
+                <img src={sports} className="img-fluid" alt="" />
+              </div>
+            </div>
+          </div>
+        </section>
       </main>
       <Footer />
     </>
