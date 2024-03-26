@@ -10,11 +10,10 @@ const Footer = () => {
       <footer id="footer" className="footer">
         <div className="footer-content">
           <div className="container">
-            <div className="row gy-4">
-              <div className="col-lg-4 col-md-12 footer-info">
+            <div className="row gy-12">
+              <div className="col-lg-2 col-md-12 footer-info">
                 <Link to="/" className="logo d-flex align-items-center">
                   <img src={footerLogo} alt="" title="" />
-                  {/* <h2>Cvidia</h2> */}
                 </Link>
                 <p>
                 Embark on a journey where virtual dreams seamlessly blend with digital realities, as we unleash the pinnacle of web excellence.
@@ -62,7 +61,7 @@ const Footer = () => {
                   </li>
                 </ul>
               </div>
-              <div className="col-lg-3 col-6 footer-links">
+              <div className="col-lg-2 col-6 footer-links">
                 <h4>Our Services</h4>
                 <ul>
                   <li>
@@ -85,9 +84,97 @@ const Footer = () => {
                     <i className="bi bi-dash"></i>
                     <HashLink smooth to ="/services/#hosting">Hosting</HashLink>
                   </li>
+                  <li>
+                    <i className="bi bi-dash"></i>
+                    <HashLink smooth to ="/services/#appdevelopment">App Development</HashLink>
+                  </li>
+                  <li>
+                    <i className="bi bi-dash"></i>
+                    <HashLink smooth to ="/services/#softwaredevelopment">Software Development</HashLink>
+                  </li>
+                  <li>
+                    <i className="bi bi-dash"></i>
+                    <HashLink smooth to ="/services/#seo">
+                      SEO
+                    </HashLink>
+                  </li>
                 </ul>
+                
               </div>
-              <div className="col-lg-3 col-md-12 footer-contact text-center text-md-start">
+              <div className="col-lg-2 col-6 footer-links">
+                <h4>Our Services</h4>
+                <ul>
+                  
+                  <li>
+                    <i className="bi bi-dash"></i>
+                    <HashLink smooth to ="/services/#vfx">
+                      VFX
+                    </HashLink>
+                  </li>
+                  <li>
+                    <i className="bi bi-dash"></i>
+                    <HashLink smooth to="/services/#motiongraphics">Motion Graphics</HashLink>
+                  </li>
+                  <li>
+                    <i className="bi bi-dash"></i>
+                    <HashLink smooth to ="/services/#databasemanagement">Database Management</HashLink>
+                  </li>
+                  <li>
+                    <i className="bi bi-dash"></i>
+                    <HashLink smooth to ="/services/#consultancy">Consultancy</HashLink>
+                  </li>
+                  <li>
+                    <i className="bi bi-dash"></i>
+                    <HashLink smooth to ="/services/#cloudservices">Cloud Services</HashLink>
+                  </li>
+                  <li>
+                    <i className="bi bi-dash"></i>
+                    <HashLink smooth to ="/services/#networksecurity">
+                      Network Security
+                    </HashLink>
+                  </li>
+                  <li>
+                    <i className="bi bi-dash"></i>
+                    <HashLink smooth to ="/services/#emailservices">
+                      Email Services
+                    </HashLink>
+                  </li>
+                </ul>
+                
+              </div>
+              <div className="col-lg-2 col-6 footer-links">
+                <h4>Our Services</h4>
+                <ul>
+                 
+                  <li>
+                    <i className="bi bi-dash"></i>
+                    <HashLink smooth to="/services/#remotesupport">Remote Support</HashLink>
+                  </li>
+                  <li>
+                    <i className="bi bi-dash"></i>
+                    <HashLink smooth to ="/services/#analytics">Analytics</HashLink>
+                  </li>
+                  <li>
+                    <i className="bi bi-dash"></i>
+                    <HashLink smooth to ="/services/#iot">Internet of Things (IoT)</HashLink>
+                  </li>
+                  <li>
+                    <i className="bi bi-dash"></i>
+                    <HashLink smooth to ="/services/#3dmodeling">3d modeling and environment desining</HashLink>
+                  </li>
+                  <li>
+                    <i className="bi bi-dash"></i>
+                    <HashLink smooth to ="/services/#videoediting">Video Editing</HashLink>
+                  </li>
+                  <li>
+                    <i className="bi bi-dash"></i>
+                    <HashLink smooth to ="/services/#photoediting">Photo Editing</HashLink>
+                  </li>
+                </ul>
+                
+              </div>
+              
+              <div className="col-lg-2 col-md-12 footer-contact text-center text-md-start">
                 <h4>Contact Us</h4>
                 <address>
                  
