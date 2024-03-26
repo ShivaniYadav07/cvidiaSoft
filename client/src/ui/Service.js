@@ -10,10 +10,10 @@ import serviceHeader from '../img/services-header.jpg'
 import s1 from '../img/services/s1.png'
 import s2 from '../img/services/s2.png'
 import s3 from '../img/services/s3.jpg'
-import s4 from '../img/services/s4.png'
-import s5 from '../img/services/s5.png'
+import s4 from '../img/services/vfxbanner.svg'
+import s5 from '../img/services/s5.jpg'
 import s6 from '../img/services/s6.png'
-import s7 from '../img/services/s7.jpg'
+import s7 from '../img/services/s4.png'
 import s8 from '../img/services/s8.png'
 import s9 from '../img/services/s9.png'
 import s10 from '../img/services/s10.png'
@@ -39,41 +39,37 @@ const Service = () => {
                 Embark on a journey where virtual dreams seamlessly blend with digital realities, as we unleash the pinnacle of web excellence.
               </h2>
             </div>
+          </div>
+        </section>
 
-            <div
-              className="row gy-5 pt-5 align-items-center"
-            >
+        <section className="services-list ">
+          <div className="container" id="webdevelopment">
+            <div className="row gy-5  align-items-center">
               <div
-                className="col-lg-5 col-md-6 service-item"
+                className="col-lg-5 col-md-6 service-item "
                 data-aos="fade-up"
                 data-aos-delay="100"
               >
-                <img
-                  src={web}
-                  className="img-fluid"
-                  alt=""
-                  title="webdevelopment-content"
-                />
+                <img src={web} className="img-fluid" alt="" />
               </div>
 
               <div
                 className="col-lg-7 col-md-6 service-item"
                 data-aos="fade-up"
-                data-aos-delay="100"
+                data-aos-delay="300"
               >
                 <div className="icon flex-shrink-0">
-                  <i className="bi bi-laptop-fill" style={{ color: "#f57813" }}></i>
+                  <i
+                    className="bi bi-laptop-fill"
+                    style={{ color: "#f5cf13" }}
+                  ></i>
                 </div>
                 <div>
                   <h4 className="title"> Web Development </h4>
                   <p className="description">
-                  In the realm of web development, Cvidia stands as a beacon of innovation and expertise. With a keen understanding of the ever-evolving digital landscape, we are committed to crafting bespoke online experiences that captivate audiences and drive business growth. Our team of seasoned developers combines technical prowess with creative flair to design and develop websites that not only look stunning but also function flawlessly across devices and platforms.
+                  In the realm of web development, Cvidia stands as a beacon of innovation and expertise. With a keen understanding of the ever-evolving digital landscape, we are committed to crafting bespoke online experiences that captivate audiences and drive business growth. Our team of seasoned developers combines technical prowess with creative flair to design and develop websites that not only look stunning but also function flawlessly across devices and platforms...
                   </p>
-                 
-                  <p className="description">
                   
-                    and more..
-                  </p>
                 </div>
               </div>
             </div>

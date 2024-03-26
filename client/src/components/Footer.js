@@ -2,9 +2,15 @@ import React from "react";
 import footerLogo from '../img/header-logo.png'
 import { Link } from "react-router-dom";
 import { HashLink } from "react-router-hash-link";
+import { animateScroll as scroll } from "react-scroll";
 
 
 const Footer = () => {
+
+  const toTop = () => {
+    scroll.scrollToTop({ delay: 0, duration: 0 });
+  };
+
   return (
     <>
       <footer id="footer" className="footer">
@@ -37,27 +43,27 @@ const Footer = () => {
                 <ul>
                   <li>
                     <i className="bi bi-dash"></i>
-                    <Link to ="/">Home</Link>
+                    <Link to ="/" onClick={toTop}>Home</Link>
                   </li>
                   <li>
                     <i className="bi bi-dash"></i>
-                    <Link to="/about">About Us</Link>
+                    <Link to="/about" onClick={toTop}>About Us</Link>
                   </li>
                   <li>
                     <i className="bi bi-dash"></i>
-                    <Link to ="/services">Services</Link>
+                    <Link to ="/services" onClick={toTop}>Services</Link>
                   </li>
                   <li>
                     <i className="bi bi-dash"></i>
-                    <Link to ="/blogs">Blog</Link>
+                    <Link to ="/blogs" onClick={toTop}>Blog</Link>
                   </li>
                   <li>
                     <i className="bi bi-dash"></i>
-                    <Link to="/careers">Careers</Link>
+                    <Link to="/careers" onClick={toTop}>Careers</Link>
                   </li>
                   <li>
                     <i className="bi bi-dash"></i>
-                    <Link to ="/contact">Contact Us</Link>
+                    <Link to ="/contact" onClick={toTop}>Contact Us</Link>
                   </li>
                 </ul>
               </div>

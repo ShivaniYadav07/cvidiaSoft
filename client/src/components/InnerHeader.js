@@ -50,13 +50,13 @@ const InnerHeader = () => {
     <>
       <header id="header" className="header fixed-top">
         <div className="container-fluid container-xl d-flex align-items-center justify-content-between">
-          <Link to="/" className="logo" onClick={toTop}>
+          <Link to="/" className="logo d-flex align-items-center" onClick={toTop}>
             <img
               src={logo}
               alt="Cvidia"
               title="Cvidia"
             />
-            {/* <h2>Cvidia</h2> */}
+            <h2 style={{'color': '#fff'}}>Cvidia</h2>
           </Link>
           <span  onClick={mobilemenu}>  
           <i className="mobile-nav-toggle mobile-nav-show bi bi-list"     
@@ -66,22 +66,22 @@ const InnerHeader = () => {
           <nav id="navbar" className="navbar">
           <ul onClick={mobilemenu}>
             <li >
-              <Link to ="/"  className={splitLocation[1] === "" ? "active" : ""}> Home</Link>
+              <Link to ="/"  onClick={toTop} className={splitLocation[1] === "" ? "active" : ""}> Home</Link>
             </li>
             <li>
-            <Link to ="/about"  className={splitLocation[1] === "about" ? "active" : ""}> About Us</Link>
+            <Link to ="/about" onClick={toTop}  className={splitLocation[1] === "about" ? "active" : ""}> About Us</Link>
             </li>
             <li>
-            <Link to ="/services"  className={splitLocation[1] === "services" ? "active" : ""}> Services</Link>
+            <Link to ="/services" onClick={toTop}  className={splitLocation[1] === "services" ? "active" : ""}> Services</Link>
             </li>
             <li>
-            <Link to ="/blogs"  className={splitLocation[1] === "blogs" ? "active" : ""}> Blog</Link>
+            <Link to ="/blogs" onClick={toTop} className={splitLocation[1] === "blogs" ? "active" : ""}> Blog</Link>
             </li>
             <li>
-            <Link to ="/careers"  className={splitLocation[1] === "careers" ? "active" : ""}> Careers</Link>
+            <Link to ="/careers" onClick={toTop} className={splitLocation[1] === "careers" ? "active" : ""}> Careers</Link>
             </li>
             <li>
-            <Link to ="/contact"  className={splitLocation[1] === "contact" ? "active" : ""}> Contact Us</Link>
+            <Link to ="/contact" onClick={toTop} className={splitLocation[1] === "contact" ? "active" : ""}> Contact Us</Link>
             </li>
           </ul>
         </nav>

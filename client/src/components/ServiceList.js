@@ -1,7 +1,11 @@
 import React from "react";
 import { HashLink } from "react-router-hash-link";
+import { animateScroll as scroll } from "react-scroll";
 
 const ServiceList = () => {
+  const toTop = () => {
+    scroll.scrollToTop({ delay: 0, duration: 0 });
+  };
   return (
     <>
       <section id="services-list" className="services-list">
@@ -24,14 +28,14 @@ const ServiceList = () => {
                 </div>
                 <div>
                   <h4 className="title">
-                    <HashLink smooth to="/services/#services-list" className="stretched-link">
+                    <HashLink smooth to="/services/#webdevelopment" className="stretched-link">
                       Web Development{" "}
                     </HashLink>
                   </h4>
                   <p className="description">
                   Our team of seasoned developers combines technical prowess with creative flair to design and develop websites that not only look stunning but also function flawlessly across devices and platforms. From intuitive user interfaces to seamless navigation, we ensure that every aspect of your website is optimized for performance and user engagement...
                   </p>
-                  <HashLink smooth to="/services/#services-list" className="btn-get-started">
+                  <HashLink smooth to="/services/#webdevelopment" className="btn-get-started">
                     Read More
                   </HashLink>
                 </div>
@@ -123,7 +127,7 @@ const ServiceList = () => {
           </div>
 
           <div className="centre">
-          <HashLink to="/services/#breadcrumbs" className="btn-get-started">
+          <HashLink to="/services" onClick={toTop} className="btn-get-started">
                     See More...
           </HashLink>
 
