@@ -601,6 +601,10 @@ section {
     top: 35px;
     z-index: 9999;
   }
+  .centre{
+    text-align: center;
+    padding-top: 2rem;
+  }
 
   .mobile-nav-active {
     overflow: hidden;
@@ -649,6 +653,7 @@ width: 100%;
   .hero {
     background-attachment: fixed;
   }
+  
 }
 
 .hero h2 {
@@ -750,6 +755,10 @@ width: 100%;
   .hero .shape {
     height: 1000px;
   }
+  .centre{
+    text-align: center;
+    padding-top: 2rem;
+  }
 }
 
 
@@ -764,6 +773,10 @@ width: 100%;
   .hero {    
     padding: 100px 0 60px 0;
    
+}
+.centre{
+  text-align: center;
+  padding-top: 2rem;
 }
 
 
@@ -862,6 +875,10 @@ width: 100%;
   .why-us .swiper-button-prev,
   .why-us .swiper-button-next {
     display: none;
+  }
+  .centre{
+    text-align: center;
+    padding-top: 2rem;
   }
 }
 

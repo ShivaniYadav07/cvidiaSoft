@@ -110,13 +110,13 @@ const Footer = () => {
               <div className="col-lg-2 col-6 footer-links">
                 <h4>Our Services</h4>
                 <ul>
-                  
                   <li>
                     <i className="bi bi-dash"></i>
                     <HashLink smooth to ="/services/#vfx">
                       VFX
                     </HashLink>
                   </li>
+                  
                   <li>
                     <i className="bi bi-dash"></i>
                     <HashLink smooth to="/services/#motiongraphics">Motion Graphics</HashLink>
@@ -151,7 +151,6 @@ const Footer = () => {
               <div className="col-lg-2 col-6 footer-links">
                 <h4>Our Services</h4>
                 <ul>
-                 
                   <li>
                     <i className="bi bi-dash"></i>
                     <HashLink smooth to="/services/#remotesupport">Remote Support</HashLink>
@@ -160,13 +159,14 @@ const Footer = () => {
                     <i className="bi bi-dash"></i>
                     <HashLink smooth to ="/services/#analytics">Analytics</HashLink>
                   </li>
+                 
                   <li>
                     <i className="bi bi-dash"></i>
                     <HashLink smooth to ="/services/#iot">Internet of Things (IoT)</HashLink>
                   </li>
                   <li>
                     <i className="bi bi-dash"></i>
-                    <HashLink smooth to ="/services/#3dmodeling">3d modeling and environment desining</HashLink>
+                    <HashLink smooth to ="/services/#3dmodeling">3d modeling</HashLink>
                   </li>
                   <li>
                     <i className="bi bi-dash"></i>
@@ -175,6 +175,10 @@ const Footer = () => {
                   <li>
                     <i className="bi bi-dash"></i>
                     <HashLink smooth to ="/services/#photoediting">Photo Editing</HashLink>
+                  </li>
+                  <li>
+                    <i className="bi bi-dash"></i>
+                    <HashLink smooth to ="/services/#wordpress">WordPress</HashLink>
                   </li>
                 </ul>
                 

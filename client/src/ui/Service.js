@@ -23,6 +23,7 @@ import s13 from '../img/services/s13.png'
 import s14 from '../img/services/s14.png'
 import s15 from '../img/services/s15.png'
 import s16 from '../img/services/s16.png'
+import s17 from '../img/services/s17.jpg'
 
 const Service = () => {
   return (
@@ -112,6 +113,7 @@ const Service = () => {
             </div>
           </div>
         </section>
+        
 
         <section className="services-list ">
           <div className="container" id="animation">
@@ -148,6 +150,7 @@ const Service = () => {
             </div>
           </div>
         </section>
+
 
         <section className="services-list light-bg" id="hosting">
           <div className="container">
@@ -749,6 +752,39 @@ used for color correction, exposure adjustment, and other essential edits...
                 data-aos-delay="100"
               >
                 <img src={s16} className="img-fluid" alt="" />
+              </div>
+            </div>
+          </div>
+        </section>
+        <section className="services-list ">
+          <div className="container" id="wordpress">
+            <div className="row gy-5  align-items-center">
+              <div
+                className="col-lg-5 col-md-6 service-item "
+                data-aos="fade-up"
+                data-aos-delay="100"
+              >
+                <img src={s17} className="img-fluid" alt="" />
+              </div>
+
+              <div
+                className="col-lg-7 col-md-6 service-item"
+                data-aos="fade-up"
+                data-aos-delay="300"
+              >
+                <div className="icon flex-shrink-0">
+                  <i
+                    className="bi bi-wordpress"
+                    style={{ color: "#f5cf13" }}
+                  ></i>
+                </div>
+                <div>
+                  <h4 className="title"> Wordpress </h4>
+                  <p className="description">
+                  Looking to build your online presence with a stunning website that captivates your audience? Look no further! Cvidia specializes in WordPress services tailored to meet your unique needs. Whether you're a small business, entrepreneur, or creative professional, we're here to bring your vision to life. With our expertise in WordPress customization, responsive design, and seamless functionality, we ensure that your website not only looks exceptional but also performs effortlessly across all devices...
+                  </p>
+                  
+                </div>
               </div>
             </div>
           </div>
