@@ -102,13 +102,31 @@ const About = () => {
                </div>
                <div className="col-md-10">
                   <div className="member-info">
-                     <h4>Aasif</h4>
-                     <span>Co-Founder</span>
-                     <p>Aasif is a visionary and entrepreneur in his own right. He has worked with IT and Engineering majors before. He has over 5 years of management experience with IT & Engineering majors and has significant outstanding experience and also an expert in corporate alliance.
+                     <h4>Aasif Ansari</h4>
+                     <span>Founder & CEO</span>
+                     <p>As the founder and CEO of Cvidia, Aasif Ansari stands at the forefront of both entrepreneurship and software development. Through his leadership, Cvidia has not only become a beacon for freelancers seeking meaningful opportunities but also a platform that leverages cutting-edge technology to streamline the hiring process for businesses. Aasif's commitment to excellence in software development and his unwavering dedication to empowering freelancers have positioned Cvidia as a trailblazer in the digital marketplace. With Aasif, Cvidia continues to innovate, disrupt, and redefine the future of work in the digital age.
                      </p>
                      <div className="social">
-                     <Link to ="https://www.google.com"><i className="bi bi-twitter"></i></Link>                
-                     <Link to ="https://www.google.com"> <i className="bi bi-linkedin"></i> </Link>
+                     <Link to ="#"><i className="bi bi-twitter"></i></Link>                
+                     <Link to ="#"> <i className="bi bi-linkedin"></i> </Link>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <div className="row member d-flex align-items-center mt-4">
+               <div className="col-md-2">
+                  <div className="pic">
+                     <img src={manag_photo2} alt='team'/>
+                  </div>
+               </div>
+               <div className="col-md-10">
+                  <div className="member-info">
+                     <h4>Shivani Yadav</h4>
+                     <span>Chief Technology Officer (CTO)</span>
+                     <p>Shivani Yadav, the Chief Technology Officer (CTO) of Cvidia, is a visionary leader whose expertise in technology and innovation has been instrumental in driving the company's success. As CTO, Shivani leads the company's technical strategy, overseeing the development of innovative solutions that enhance the platform's performance and user experience.</p>
+                     <div className="social">
+                        <Link to ="#"><i className="bi bi-twitter"></i></Link>                
+                        <Link to ="#"> <i className="bi bi-linkedin" target="_blank"></i> </Link>
                      </div>
                   </div>
                </div>
@@ -123,11 +141,30 @@ const About = () => {
                   <div className="member-info">
                      <h4>Ayan Ansari</h4>
                      <span>Graphic Designer</span>
-                     <p>Aatif is a passionate graphic designer with the experience of ... years.
+                     <p>Ayan Ansari, the Chief Creative Officer (CCO) of Cvidia, is a visionary leader whose creative flair and strategic acumen have been pivotal in shaping the company's brand identity and user experience. Over the years, Ayan has cultivated a diverse skill set, ranging from graphic design and multimedia production to brand development and user experience design. As CCO, Ayan leads the company's creative strategy, ensuring that every aspect of the brand, from visual aesthetics to user interface design, resonates with the company's values and mission.
                      </p>
                      <div className="social">
-                     <Link to ="https://www.google.com"><i className="bi bi-twitter"></i></Link>                
-                     <Link to ="https://www.google.com"> <i className="bi bi-linkedin"></i> </Link>
+                     <Link to ="#"><i className="bi bi-twitter"></i></Link>                
+                     <Link to ="#"> <i className="bi bi-linkedin"></i> </Link>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <div className="row member d-flex align-items-center mt-4 ">
+               <div className="col-md-2">
+                  <div className="pic">
+                  <img src={manag_photo1} alt='team' />
+                  </div>
+               </div>
+               <div className="col-md-10">
+                  <div className="member-info">
+                     <h4>Abdul Khalik</h4>
+                     <span>Chief Financial Officer (CFO)</span>
+                     <p>Abdul Khalik, the Chief Financial Officer (CFO) of Cvidia, is a seasoned financial strategist whose expertise in fiscal management and prudent decision-making has been instrumental in driving the company's financial success. Over the years, Mr. Abdul has honed his skills in financial planning, budgeting, and risk management, establishing himself as a trusted advisor and steward of financial resources. As CFO, Mr. Abdul Khalik oversees the company's financial operations, implementing strategies to optimize revenue, manage expenses, and mitigate risks.
+                     </p>
+                     <div className="social">
+                     <Link to ="#"><i className="bi bi-twitter"></i></Link>                
+                     <Link to ="#"> <i className="bi bi-linkedin"></i> </Link>
                      </div>
                   </div>
                </div>
@@ -140,17 +177,35 @@ const About = () => {
                </div>
                <div className="col-md-10">
                   <div className="member-info">
-                     <h4>Shivani Yadav</h4>
-                     <span>Web Developer</span>
-                     <p>Shivani is a visionary and a web developer in her own right with the experience of 2 years.</p>
-                     {/* <p> Sundar has extensive multi-functional management experience in marketing, sales, business and corporate development and holds a Bachelors degree in  Electrical & Electronic Engineering.</p> */}
+                     <h4>Tanya Sharma</h4>
+                     <span>Head of Human Recources (HR)</span>
+                     <p>Tanya Sharma, the Head of Human Resources (HR) at Cvidia, is a compassionate leader whose commitment to nurturing talent and fostering a positive workplace culture has been pivotal in driving the company's success. Over the years, Tanya has honed her skills in talent acquisition, employee development, and conflict resolution, establishing herself as a trusted advocate for both the company and its employees. Under Tanya's leadership, the HR team operates with integrity and empathy, fostering open communication and collaboration across the organization. With Tanya Sharma at the helm of HR, Cvidia is well-positioned to continue its trajectory of growth and innovation, building a team of passionate professionals dedicated to shaping the future of the freelance industry.</p>
                      <div className="social">
-                        <Link to ="https://www.google.com"><i className="bi bi-twitter"></i></Link>                
-                        <Link to ="https://www.google.com"> <i className="bi bi-linkedin" target="_blank"></i> </Link>
+                        <Link to ="#"><i className="bi bi-twitter"></i></Link>                
+                        <Link to ="#"> <i className="bi bi-linkedin" target="_blank"></i> </Link>
                      </div>
                   </div>
                </div>
             </div>
+            <div className="row member d-flex align-items-center mt-4">
+               <div className="col-md-2">
+                  <div className="pic">
+                     <img src={manag_photo2} alt='team'/>
+                  </div>
+               </div>
+               <div className="col-md-10">
+                  <div className="member-info">
+                     <h4>Pooja Tyagi</h4>
+                     <span>Chief Marketing Officer (CMO)</span>
+                     <p>Pooja Tyagi, the Chief Marketing Officer (CMO) of Cvidia, is a dynamic leader whose innovative marketing strategies and keen understanding of consumer behavior have been instrumental in driving the company's brand awareness and growth. With a passion for storytelling and a deep appreciation for the power of digital media, Pooja brings a wealth of experience and creativity to her role.</p>
+                     <div className="social">
+                        <Link to ="#"><i className="bi bi-twitter"></i></Link>                
+                        <Link to ="#"> <i className="bi bi-linkedin" target="_blank"></i> </Link>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         
          </div>
       </section>
    

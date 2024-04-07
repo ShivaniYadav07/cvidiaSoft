@@ -70,6 +70,34 @@ const ServiceList = () => {
                 </div>
               </div>
             </div>
+
+            <div
+              className="col-lg-4 col-md-6 service-item d-flex"
+              data-aos="fade-up"
+              data-aos-delay="200"
+            >
+              <div className="single-service">
+                <div className="icon flex-shrink-0">
+                  <i
+                    className="bi bi-people-fill"
+                    style={{ color: "#1566a0" }}
+                  ></i>
+                </div>
+                <div>
+                  <h4 className="title">
+                    <HashLink to="/services/#softwaredevelopment" className="stretched-link">
+                      Software Development
+                    </HashLink>
+                  </h4>
+                  <p className="description">
+                  In a digital age where innovation drives success, having bespoke software solutions can be the key differentiator for your business. At Cvidia, we specialize in crafting tailored software solutions that align perfectly with your unique needs and objectives.With a team of seasoned developers proficient in a wide range of programming languages...
+                  </p>
+                  <HashLink to="/services/#softwaredevelopment" className="btn-get-started">
+                    Read More
+                  </HashLink>
+                </div>
+              </div>
+            </div>
             <div
               className="col-lg-4 col-md-6 service-item d-flex"
               data-aos="fade-up"
@@ -131,20 +159,20 @@ const ServiceList = () => {
               <div className="single-service">
                 <div className="icon flex-shrink-0">
                   <i
-                    className="bi bi-search-heart-fill"
+                    className="bi bi-cloud"
                     style={{ color: "#eb0f0f" }}
                   ></i>
                 </div>
                 <div>
                   <h4 className="title">
-                    <HashLink to="/services/#seo" className="stretched-link" id="hosting">
-                      SEO{" "}
+                    <HashLink to="/services/#cloudservices" className="stretched-link" id="cloudservices">
+                      Cloud Services{" "}
                     </HashLink>
                   </h4>
                   <p className="description">
-                  Our robust infrastructure and cutting-edge technology ensure lightning-fast load times, optimal performance, and maximum uptime for your website or application. With scalable hosting plans designed to grow with your business, we offer flexibility and peace of mind, allowing you to focus on what matters most—delivering exceptional experiences to your users...{" "}
+                  Providing innovative cloud solutions that empower organizations to streamline operations, drive innovation, and accelerate growth.We offer a comprehensive range of cloud services tailored to your specific requirements. From public, private, and hybrid cloud solutions to Infrastructure as a Service (IaaS), Platform as a Service (PaaS)...{" "}
                   </p>
-                  <HashLink to="/services/#seo" className="btn-get-started">
+                  <HashLink to="/services/#cloudservices" className="btn-get-started">
                     Read More
                   </HashLink>
                 </div>
@@ -203,6 +231,7 @@ const ServiceList = () => {
                 </div>
               </div>
             </div>
+           
             <div
               className="col-lg-4 col-md-6 service-item d-flex"
               data-aos="fade-up"
@@ -211,47 +240,20 @@ const ServiceList = () => {
               <div className="single-service">
                 <div className="icon flex-shrink-0">
                   <i
-                    className="bi bi-people-fill"
-                    style={{ color: "#1566a0" }}
-                  ></i>
-                </div>
-                <div>
-                  <h4 className="title">
-                    <HashLink to="/services/#consultancy" className="stretched-link">
-                      Consultancy
-                    </HashLink>
-                  </h4>
-                  <p className="description">
-                  In an ever-evolving business landscape, navigating challenges and seizing opportunities requires strategic insight and expertise. At Cvidia, we offer comprehensive consultancy services to help businesses thrive, innovate, and achieve sustainable growth.With a diverse team of season consultants spanning various industries and disciplines...
-                  </p>
-                  <HashLink to="/services/#consultancy" className="btn-get-started">
-                    Read More
-                  </HashLink>
-                </div>
-              </div>
-            </div>
-            <div
-              className="col-lg-4 col-md-6 service-item d-flex"
-              data-aos="fade-up"
-              data-aos-delay="200"
-            >
-              <div className="single-service">
-                <div className="icon flex-shrink-0">
-                  <i
-                    className="bi bi-headset-vr"
+                    className="bi bi-reception-4"
                     style={{ color: "#15a04a" }}
                   ></i>
                 </div>
                 <div>
                   <h4 className="title">
-                    <HashLink to="/services/#VR-content" className="stretched-link">
-                      Virtual Reality
+                    <HashLink to="/services/#networksecurity" className="stretched-link">
+                      Network Security
                     </HashLink>
                   </h4>
                   <p className="description" style={{marginBottom: '2.2rem'}}>
-                  As pioneers in immersive technology, we are dedicated to revolutionizing the way we experience and interact with digital content. Through cutting-edge VR experiences, we transport users to captivating virtual environments where they can explore, learn, and engage like never before...
+                  In an increasingly interconnected world, safeguarding your network against cyber threats is paramount to protecting your business.Providing comprehensive network security solutions that help organizations mitigate risks, detect threats, and ensure the integrity and confidentiality of their data...
                   </p>
-                  <HashLink to="/services/#VR-content" className="btn-get-started">
+                  <HashLink to="/services/networksecurity" className="btn-get-started">
                     Read More
                   </HashLink>
                 </div>
