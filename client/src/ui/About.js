@@ -10,6 +10,9 @@ import Footer from '../components/Footer.js';
 import { Link } from 'react-router-dom';
 import abtHeader from '../img/about-header.jpg'
 import { useEffect } from 'react';
+import t1 from '../img/team/t1.png'
+import t2 from '../img/team/t2.png'
+
 
 const About = () => {
    useEffect(() => {
@@ -190,7 +193,25 @@ const About = () => {
             <div className="row member d-flex align-items-center mt-4">
                <div className="col-md-2">
                   <div className="pic">
-                     <img src={manag_photo2} alt='team'/>
+                     <img src={t2} alt='team'/>
+                  </div>
+               </div>
+               <div className="col-md-10">
+                  <div className="member-info">
+                     <h4>Meharban Ali</h4>
+                     <span>Human Recources (HR)</span>
+                     <p>Meharban Ali, Human Resources (HR) at Cvidia, is a compassionate HR whose commitment to nurturing talent and fostering a positive workplace culture has been pivotal in driving the company's success. Over the years, Meharban  has honed his skills in talent acquisition, employee development, and conflict resolution, establishing himself as a trusted advocate for both the company and its employees.With Meharban at the helm of HR, Cvidia is well-positioned to continue its trajectory of growth and innovation.</p>
+                     <div className="social">
+                        <Link to ="#"><i className="bi bi-twitter"></i></Link>                
+                        <Link to ="#"> <i className="bi bi-linkedin" target="_blank"></i> </Link>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <div className="row member d-flex align-items-center mt-4">
+               <div className="col-md-2">
+                  <div className="pic">
+                     <img src={t1} alt='team'/>
                   </div>
                </div>
                <div className="col-md-10">
@@ -200,7 +221,7 @@ const About = () => {
                      <p>Pooja Tyagi, the Chief Marketing Officer (CMO) of Cvidia, is a dynamic leader whose innovative marketing strategies and keen understanding of consumer behavior have been instrumental in driving the company's brand awareness and growth. With a passion for storytelling and a deep appreciation for the power of digital media, Pooja brings a wealth of experience and creativity to her role.</p>
                      <div className="social">
                         <Link to ="#"><i className="bi bi-twitter"></i></Link>                
-                        <Link to ="#"> <i className="bi bi-linkedin" target="_blank"></i> </Link>
+                        <Link to ="https://www.linkedin.com/in/pooja-tyagi-1a1b51179"> <i className="bi bi-linkedin" target="_blank"></i> </Link>
                      </div>
                   </div>
                </div>
