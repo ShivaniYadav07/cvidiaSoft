@@ -1,5 +1,5 @@
 import React from "react";
-import shapeImg from "../img/vibrant.mp4";
+import shapeImg from "../img/cvidiahero.mp4";
 // import heroImg1 from "../img/header/hero-image-1.jpeg";
 // import heroImg2 from "../img/header/hero-image-2.jpeg";
 // import heroImg3 from "../img/header/hero-image-3.jpeg";
