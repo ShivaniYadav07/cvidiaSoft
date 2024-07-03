@@ -4,6 +4,7 @@ import InnerHeader from '../components/InnerHeader.js';
 import Footer from '../components/Footer.js';
 import contactHeader from '../img/contact-header.jpg';
 import axios from 'axios';
+import MetaData from '../components/MetaData.js';
 
 const Contact = () => {
 
@@ -91,6 +92,7 @@ const Contact = () => {
 
   return (
     <>
+    <MetaData title="Cvidia - Contact" />
       <InnerHeader />
       <InnerHeaderBanner name={'Contact Us'} img={contactHeader} />
       <main id="main">

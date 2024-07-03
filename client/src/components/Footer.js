@@ -180,6 +180,10 @@ const Footer = () => {
                     <i className="bi bi-dash"></i>
                     <HashLink smooth to ="/services/#wordpress">WordPress</HashLink>
                   </li>
+                  <li>
+                    <i className="bi bi-dash"></i>
+                    <HashLink smooth to ="/blogs/#main">FAQ</HashLink>
+                  </li>
                 </ul>
                 
               </div>

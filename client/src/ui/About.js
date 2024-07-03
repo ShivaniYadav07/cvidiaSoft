@@ -12,6 +12,7 @@ import abtHeader from '../img/about-header.jpg'
 import { useEffect } from 'react';
 import t1 from '../img/team/t1.png'
 import t2 from '../img/team/t2.png'
+import MetaData from '../components/MetaData.js';
 
 
 const About = () => {
@@ -21,6 +22,7 @@ const About = () => {
     }, []);
   return (
     <>
+     <MetaData title="Cvidia - About Us" />
    <InnerHeader />
    <InnerHeaderBanner name={"About Us"} img = {abtHeader}/>
 

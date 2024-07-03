@@ -23,11 +23,20 @@ const Carousel = () => {
           >
             <div className="col-lg-7 col-md-12 col-12">
               <h2 data-aos="fade-up">
-              Virtual Dreams, Digital Realities, Web Excellence Unleashed.
+                Comprehensive Digital Solutions by Cvidia
               </h2>
               <blockquote data-aos="fade-up" data-aos-delay="100">
                 <p>
-                Embark on a journey where virtual dreams seamlessly blend with digital realities, as we unleash the pinnacle of web excellence.
+                  In the realm of digital services, Cvidia stands as
+                  a beacon of innovation and expertise. Our
+                  comprehensive solutions range from web
+                  development and virtual reality to animation,
+                  hosting, app development, SEO, and beyond. We
+                  are committed to crafting bespoke online
+                  experiences that captivate audiences and drive
+                  business growth. Explore our diverse services
+                  below and discover how we can help you achieve
+                  your digital vision.
                 </p>
               </blockquote>
               <div className="d-flex align-items-center">

@@ -56,8 +56,6 @@ const ClientList = () => {
                   spaceBetween: 15,
                 },
               }}
-              onSwiper={(swiper) => console.log(swiper)}
-              onSlideChange={() => console.log("slide change")}
             >
               <SwiperSlide>
                 <img src={client01} className="img-fluid" alt="" />

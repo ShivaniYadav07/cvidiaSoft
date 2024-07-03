@@ -5,10 +5,12 @@ import InnerHeaderBanner from "../components/InnerHeaderBanner.js";
 import InnerHeader from "../components/InnerHeader.js";
 import Footer from "../components/Footer.js";
 import { Link } from "react-router-dom";
+import MetaData from "../components/MetaData.js";
 
 const NoPage = () => {
   return (
     <>
+     <MetaData title="Cvidia- Page not found" />
       <InnerHeader />
       <InnerHeaderBanner name={"Page Not Found"} img={careerHeader} />
 

@@ -6,10 +6,13 @@ import ClientList from "../components/ClientList.js";
 import Facts from "../components/Facts.js";
 import ServiceList from "../components/ServiceList.js";
 import Revenue from "../components/Revenue.js";
+import MetaData from "../components/MetaData.js";
+import FAQ from "../components/FAQ.js";
 
 const Home = () => {
   return (
     <>
+     <MetaData title="Cvidia - Home" />
       <InnerHeader />
       <Carousel />
       <main id="main">
@@ -17,6 +20,7 @@ const Home = () => {
         <ClientList/>
         <Facts/>
         <Revenue/>
+        <FAQ />
       </main>
       <Footer />
     </>

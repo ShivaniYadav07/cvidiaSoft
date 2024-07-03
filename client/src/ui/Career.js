@@ -4,10 +4,12 @@ import careerHeader from "../img/careers.jpg";
 import InnerHeaderBanner from "../components/InnerHeaderBanner.js";
 import InnerHeader from "../components/InnerHeader.js";
 import Footer from "../components/Footer.js";
+import MetaData from "../components/MetaData.js";
 
 const Career = () => {
   return (
     <>
+     <MetaData title="Cvidia - Careers" />
       <InnerHeader />
       <InnerHeaderBanner name={"Careers"} img={careerHeader} 
       

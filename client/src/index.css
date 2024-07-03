@@ -101,7 +101,7 @@ a {
 }
 
 a:hover {
-  color: #fff;
+  color: #0b5281c5;
   text-decoration: none;
 }
 
@@ -934,7 +934,15 @@ width: 100%;
 /*.services-list {
 	background:var(--white)
 }*/
+.service-item .common-btn {
+  position: absolute;
+  bottom: 2px;
+}
 
+.single-service {
+  position: relative;
+  padding-bottom: 60px; 
+}
 .services-list .service-item {
   position: relative;    
 }
@@ -2898,4 +2906,18 @@ padding:10px;
   text-align: center;
   font-size: 13px;
   color:  var(--dark-3);
+}
+
+.faq-wrapper {
+  max-width: 60%;
+  margin: 2rem auto;
+}
+
+
+@media (max-width: 768px) {
+  .faq-wrapper {
+    padding: 10px;
+    max-width: 100%;
+  }
+
 }
