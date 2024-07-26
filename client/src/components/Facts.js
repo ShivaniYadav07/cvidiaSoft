@@ -9,7 +9,8 @@ const Facts = () => {
             <div className="col-lg-12 text-center">
               <div className="section-header">
                 <h2 className="text-white">Our Footprints</h2>
-                <p>Delivering service excellence to over 50+ Happy Customers across India... </p>
+                <p>Delivering service excellence to over 50+ happy customers across India, we pride ourselves on
+                the quality and reliability of our digital solutions.</p>
               </div>
               <div className="row counters">
                 <div className="col-lg-4 col-6 text-center">
