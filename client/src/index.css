@@ -139,14 +139,21 @@ section {
   padding-bottom: 30px;
 }
 
-.section-header h1 {
+.section-h2  {
+  font-size: 2rem !important;
+  font-weight: 700;
+  color: #0a0a0a !important;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  position: relative;
+}
+.service-heading{
   /*font-size: 32px;*/
   font-weight: 600;
   margin-bottom: 20px;
   padding-bottom: 20px;
   position: relative;
 }
-
 .section-header h1:after {
   content: "";
   position: absolute;
