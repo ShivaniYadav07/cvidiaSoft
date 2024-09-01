@@ -2,15 +2,25 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" 
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 
-        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-
-  <!-- Created with Free Online Sitemap Generator www.xml-sitemaps.com -->
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   
   <url>
     <loc>https://cvidia.com/</loc>
     <lastmod>2024-07-29T10:55:14+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.00</priority>
+    <image:image>
+      <image:loc>https://cvidia.com/img/header-logo.png</image:loc>
+      <image:caption>Hero Image</image:caption>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://cvidia.com/img/video_thumbnail.jpg</video:thumbnail_loc>
+      <video:title>Welcome to Cvidia</video:title>
+      <video:description>Explore our latest features and updates in this video.</video:description>
+      <video:content_loc>https://cvidia.com/img/cvidiahero.mp4</video:content_loc>
+      <video:duration>120</video:duration>
+    </video:video>
   </url>
   
   <url>
@@ -18,13 +28,30 @@
     <lastmod>2024-07-29T10:55:14+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
-  </url>
-  
-  <url>
-    <loc>https://cvidia.com/contact</loc>
-    <lastmod>2024-07-29T10:55:14+00:00</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.64</priority>
+    <image:image>
+      <image:loc>https://cvidia.com/img/OIP.jpeg</image:loc>
+      <image:caption>About Page</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cvidia.com/img/team/women.png</image:loc>
+      <image:caption>About Page</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cvidia.com/img/about-header.jpg</image:loc>
+      <image:caption>About Page</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cvidia.com/img/team/R.png</image:loc>
+      <image:caption>About Page</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cvidia.com/img/team/t1.png</image:loc>
+      <image:caption>About Page</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cvidia.com/img/team/t2.png</image:loc>
+      <image:caption>About Page</image:caption>
+    </image:image>
   </url>
 
   <url>
@@ -32,6 +59,94 @@
     <lastmod>2024-07-29T10:55:14+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://cvidia.com/img/service1.png</image:loc>
+      <image:caption>Services Image</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cvidia.com/img/vr1.png</image:loc>
+      <image:caption>Services Image</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cvidia.com/img/anim.jpeg</image:loc>
+      <image:caption>Services Image</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cvidia.com/img/hosting.png</image:loc>
+      <image:caption>Services Image</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cvidia.com/img/services-header.jpg</image:loc>
+      <image:caption>Services Image</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cvidia.com/img/services/s1.png</image:loc>
+      <image:caption>Services Image</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cvidia.com/img/services/s2.png</image:loc>
+      <image:caption>Services Image</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cvidia.com/img/services/s3.jpg</image:loc>
+      <image:caption>Services Image</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cvidia.com/img/services/vfxbanner.svg</image:loc>
+      <image:caption>Services Image</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cvidia.com/img/services/s5.jpg</image:loc>
+      <image:caption>Services Image</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cvidia.com/img/services/s6.png</image:loc>
+      <image:caption>Services Image</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cvidia.com/img/services/s4.png</image:loc>
+      <image:caption>Services Image</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cvidia.com/img/services/s8.png</image:loc>
+      <image:caption>Services Image</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cvidia.com/img/services/s9.png</image:loc>
+      <image:caption>Services Image</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cvidia.com/img/services/s10.png</image:loc>
+      <image:caption>Services Image</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cvidia.com/img/services/s11.png</image:loc>
+      <image:caption>Services Image</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cvidia.com/img/services/s12.png</image:loc>
+      <image:caption>Services Image</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cvidia.com/img/services/s13.png</image:loc>
+      <image:caption>Services Image</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cvidia.com/img/services/s14.png</image:loc>
+      <image:caption>Services Image</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cvidia.com/img/services/s15.png</image:loc>
+      <image:caption>Services Image</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cvidia.com/img/services/s16.png</image:loc>
+      <image:caption>Services Image</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cvidia.com/img/services/s17.png</image:loc>
+      <image:caption>Services Image</image:caption>
+    </image:image>
   </url>
   
   <url>
@@ -39,13 +154,11 @@
     <lastmod>2024-07-29T10:55:14+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.70</priority>
-  </url>
-  
-  <url>
-    <loc>https://cvidia.com/blog/ai-trends-2024</loc>
-    <lastmod>2024-07-29T10:55:14+00:00</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.64</priority>
+    <image:image>
+      <image:loc>https://cvidia.com/img/blog.jpg</image:loc>
+      <image:caption>Blog Banner</image:caption>
+    </image:image>
+    <!-- Add more image entries if necessary -->
   </url>
   
   <url>
@@ -53,6 +166,27 @@
     <lastmod>2024-07-29T10:55:14+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.64</priority>
+    <image:image>
+      <image:loc>https://cvidia.com/img/careers_banner.png</image:loc>
+      <image:caption>Careers Page Image</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://cvidia.com/img/careers.jpg</image:loc>
+      <image:caption>Careers Page Image</image:caption>
+    </image:image>
+    <!-- Add more image entries if necessary -->
+  </url>
+    
+  <url>
+    <loc>https://cvidia.com/contact</loc>
+    <lastmod>2024-07-29T10:55:14+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.64</priority>
+    <image:image>
+      <image:loc>https://cvidia.com/img/contact-header.jpg</image:loc>
+      <image:caption>Contact Page Image</image:caption>
+    </image:image>
+    <!-- Add more image entries if necessary -->
   </url>
 
 </urlset>
