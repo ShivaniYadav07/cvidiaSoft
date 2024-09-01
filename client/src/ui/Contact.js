@@ -129,7 +129,7 @@ const Contact = () => {
                   <i className="bi bi-phone flex-shrink-0"></i>
                   <div>
                     <h4>Call:</h4>
-                    <p>+91 8126537626</p>
+                    <p><a href="tel:+918126537626">+91 8126537626</a></p>
                   </div>
                 </div>
               </div>

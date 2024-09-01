@@ -194,7 +194,10 @@ const Footer = () => {
                  
                Office No. 44, Ground Floor, <br/> Aithal buzurg <br />Laksar, Haridwar, <br/> Uttarakhand - 247663.
                   <br />
-                  <strong>Phone:</strong> +91 8126537626 <br />
+                  <strong>Phone:</strong> 
+<a href="tel:+918126537626">+91 8126537626</a>
+<br />
+
                   <strong>Email: </strong>
                   <a href="mailto:info@cvidia.com">                  
                      info@cvidia.com
