@@ -23,7 +23,7 @@ import s13 from '../img/services/s13.png'
 import s14 from '../img/services/s14.png'
 import s15 from '../img/services/s15.png'
 import s16 from '../img/services/s16.png'
-import s17 from '../img/services/s17.jpg'
+import s17 from '../img/services/s17.png'
 
 const Service = () => {
   return (
@@ -769,7 +769,7 @@ const Service = () => {
           <div className="container" id="photoediting">
             <div className="row gy-5 align-items-center">
             <div
-                className="col-lg-5 col-md-6 service-item order-first order-sm-last"
+                className="col-lg-5 col-md-6 service-item"
                 data-aos="fade-up"
                 data-aos-delay="100"
               >
